@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+salon_crawler.db
+media/
+output/
