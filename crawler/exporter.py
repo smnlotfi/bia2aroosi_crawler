@@ -115,11 +115,11 @@ FIELD_LIMITS: dict[str, dict[str, int]] = {
     "catalog.service": {"name": 200, "slug": 100},
 }
 
-# PK ranges for crawled data (avoid collision with seed)
+# PK ranges for crawled fixture (standalone sample_output.json)
 PK = {
     "user": 110001,
     "profile": 310001,
-    "file": 210001,
+    "file": 20001,
     "supplier": 410001,
     "personnel": 710001,
     "service": 610001,
@@ -129,8 +129,17 @@ PK = {
     "dateoverrideinterval": 930001,
     "dateclosure": 940001,
     "supplierphone": 950001,
-    "suppliergalleryitem": 951001,
 }
+
+FILE_PURPOSE_PREFIX = {
+    "avatar": "avatar",
+    "supplier_cover": "cover",
+    "supplier_logo": "logo",
+    "service_image": "service",
+    "supplier_gallery": "gallery",
+}
+
+UPLOAD_MONTH = "2026/06"
 
 
 def _public_id(namespace: str, key: str) -> str:
@@ -208,12 +217,24 @@ def validate_fixture(records: list[dict]) -> list[str]:
     pks_by_model: dict[str, set[int]] = {}
     user_phones: dict[str, int] = {}
     supplier_slugs: dict[str, int] = {}
+    storage_keys: dict[str, int] = {}
 
     for rec in records:
         model = rec["model"]
         pk = rec["pk"]
         fields = rec["fields"]
         pks_by_model.setdefault(model, set()).add(pk)
+
+        if model == "files.file":
+            key = fields.get("storage_key")
+            if key:
+                if key in storage_keys:
+                    errors.append(
+                        f"files.file pk={pk}: duplicate storage_key {key!r} "
+                        f"(also used by pk={storage_keys[key]})"
+                    )
+                else:
+                    storage_keys[key] = pk
 
         if model == "accounts.user":
             if "deleted_at" in fields:
@@ -316,7 +337,7 @@ def _reset_pk_counters() -> None:
     PK = {
         "user": 110001,
         "profile": 310001,
-        "file": 210001,
+        "file": 20001,
         "supplier": 410001,
         "personnel": 710001,
         "service": 610001,
@@ -326,22 +347,12 @@ def _reset_pk_counters() -> None:
         "dateoverrideinterval": 930001,
         "dateclosure": 940001,
         "supplierphone": 950001,
-        "suppliergalleryitem": 951001,
     }
 
 
-def _storage_key(local_path: str, purpose: str, idx: int) -> str:
-    p = Path(local_path)
-    ext = p.suffix or ".jpg"
-    month = datetime.utcnow().strftime("%Y/%m")
-    names = {
-        "avatar": f"avatar-{idx:04d}{ext}",
-        "supplier_cover": f"cover-{idx:04d}{ext}",
-        "supplier_logo": f"logo-{idx:04d}{ext}",
-        "supplier_gallery": f"gallery-{idx:04d}{ext}",
-        "service_image": f"service-{idx:04d}{ext}",
-    }
-    return f"uploads/{month}/{names.get(purpose, p.name)}"
+def _storage_key_for_purpose(purpose: str, serial: int, ext: str = ".jpg") -> str:
+    prefix = FILE_PURPOSE_PREFIX.get(purpose, "file")
+    return f"uploads/{UPLOAD_MONTH}/{prefix}-{serial:02d}{ext}"
 
 
 def _find_image_record(session: Session, url: str) -> ImageDownload | None:
@@ -353,7 +364,7 @@ def _make_file_record(
     url: str,
     purpose: str,
     uploaded_by: int,
-    file_idx: int,
+    storage_serial: int,
 ) -> dict | None:
     rec = _find_image_record(session, url)
     if not rec:
@@ -361,23 +372,48 @@ def _make_file_record(
     path = Path(rec.local_path)
     if not path.exists():
         return None
+    ext = path.suffix or ".jpg"
     size = path.stat().st_size
     pk = _next_pk("file")
-    storage_key = _storage_key(rec.local_path, purpose, file_idx)
+    storage_key = _storage_key_for_purpose(purpose, storage_serial, ext)
     dest = ROOT / "media" / storage_key
     dest.parent.mkdir(parents=True, exist_ok=True)
     if not dest.exists():
         dest.write_bytes(path.read_bytes())
+    checksum = rec.checksum or ""
     return serialize_record("files.file", pk, {
         **_base_fields("file", f"{pk}:{url}"),
         "storage_key": storage_key,
         "original_name": Path(storage_key).name,
         "mime_type": mime_for_path(rec.local_path),
         "size_bytes": size,
-        "checksum": rec.checksum or "",
+        "checksum": checksum,
         "purpose": purpose,
         "uploaded_by": uploaded_by,
     })
+
+
+def _plan_file(
+    session: Session,
+    url: str | None,
+    purpose: str,
+    uploaded_by: int,
+    url_to_pk: dict[str, int],
+    pending_files: list[dict],
+    storage_serial: list[int],
+) -> int | None:
+    """Create files.file once per URL; reuse pk for avatar/cover when URL is the same."""
+    if not url:
+        return None
+    if url in url_to_pk:
+        return url_to_pk[url]
+    rec = _make_file_record(session, url, purpose, uploaded_by, storage_serial[0])
+    if not rec:
+        return None
+    storage_serial[0] += 1
+    pending_files.append(rec)
+    url_to_pk[url] = rec["pk"]
+    return rec["pk"]
 
 
 def _format_phone(phone: str, idx: int) -> str:
@@ -453,41 +489,18 @@ def _supplier_social_fields(social_links, primary_phone: str | None = None) -> d
         Platform.website: "website_url",
     }
     fields = {
-        field_map[link.platform]: link.url
-        for link in social_links
-        if link.platform in field_map
+        "instagram_url": "",
+        "telegram_url": "",
+        "whatsapp_url": "",
+        "website_url": "",
     }
-    if "whatsapp_url" not in fields and primary_phone:
+    for link in social_links:
+        key = field_map.get(link.platform)
+        if key:
+            fields[key] = link.url
+    if not fields["whatsapp_url"] and primary_phone:
         fields["whatsapp_url"] = _whatsapp_url(primary_phone)
     return fields
-
-
-def _gallery_caption(img, g_idx: int, defaults: list[str]) -> str:
-    caption = (img.caption or "").strip()
-    if caption:
-        return _truncate(caption, FIELD_LIMITS["suppliers.suppliergalleryitem"]["caption"])
-    return defaults[g_idx % len(defaults)]
-
-
-def _cached_file_record(
-    session: Session,
-    url: str | None,
-    purpose: str,
-    uploaded_by: int,
-    file_idx: int,
-    cache: dict[str, dict],
-) -> dict | None:
-    if not url:
-        return None
-    if url not in cache:
-        cache[url] = _make_file_record(session, url, purpose, uploaded_by, file_idx)
-    return cache[url]
-
-
-def _append_unique(records: list[dict], seen_pks: set[int], record: dict | None) -> None:
-    if record and record["pk"] not in seen_pks:
-        records.append(record)
-        seen_pks.add(record["pk"])
 
 
 def export_fixture(
@@ -496,7 +509,8 @@ def export_fixture(
     province_code: str | None = None,
     mark_exported: bool = True,
     include_exported: bool = False,
-    include_files: bool = False,
+    include_files: bool = True,
+    include_gallery: bool = False,
     validate: bool = True,
 ) -> Path:
     if include_exported:
@@ -517,9 +531,9 @@ def export_fixture(
     city_counters: dict[str, int] = {}
     supplier_idx = 0
     sched = templates["scheduling"]
-    gallery_captions = templates.get("gallery_captions", ["فضای داخلی"])
     export_dateclosure = templates.get("export_dateclosure", False)
     used_user_phones: set[str] = set()
+    storage_serial = [1]
 
     for job in jobs:
         salon = (
@@ -553,27 +567,22 @@ def export_fixture(
         avatar_url = image_urls[0] if image_urls else logo_url
         cover_url = image_urls[0] if image_urls else logo_url
 
-        avatar_pk = None
-        cover_pk = None
-        logo_pk = None
-        file_cache: dict[str, dict] = {}
-        seen_file_pks: set[int] = set()
-
+        pending_files: list[dict] = []
+        url_to_pk: dict[str, int] = {}
+        avatar_pk = cover_pk = logo_pk = None
         if include_files:
-            avatar_file = _cached_file_record(
-                session, avatar_url, "avatar", user_pk, supplier_idx, file_cache,
+            avatar_pk = _plan_file(
+                session, avatar_url, "avatar", user_pk,
+                url_to_pk, pending_files, storage_serial,
             )
-            cover_file = _cached_file_record(
-                session, cover_url, "supplier_cover", user_pk, supplier_idx, file_cache,
+            cover_pk = _plan_file(
+                session, cover_url, "supplier_cover", user_pk,
+                url_to_pk, pending_files, storage_serial,
             )
-            logo_file = _cached_file_record(
-                session, logo_url, "supplier_logo", user_pk, supplier_idx, file_cache,
+            logo_pk = _plan_file(
+                session, logo_url, "supplier_logo", user_pk,
+                url_to_pk, pending_files, storage_serial,
             )
-            for f in (avatar_file, cover_file, logo_file):
-                _append_unique(block, seen_file_pks, f)
-            avatar_pk = avatar_file["pk"] if avatar_file else None
-            cover_pk = cover_file["pk"] if cover_file else None
-            logo_pk = logo_file["pk"] if logo_file else None
 
         contact_phone = _primary_contact_phone(salon.phones, supplier_idx)
         user_phone = _unique_user_phone(
@@ -581,6 +590,7 @@ def export_fixture(
         )
         full_name = salon.manager_name or salon.name
 
+        # 1. accounts.user
         block.append(serialize_record("accounts.user", user_pk, {
             "public_id": _public_id("user", salon.source_id),
             "password": templates["default_password_hash"],
@@ -598,6 +608,32 @@ def export_fixture(
             "user_permissions": [],
         }))
 
+        # 2. files.file (+ service images planned before profile)
+        service_image_pks: list[int | None] = []
+        if include_files:
+            for s_idx, svc in enumerate(templates["services"]):
+                img_url = image_urls[s_idx % len(image_urls)] if image_urls else cover_url
+                svc_pk_file = _plan_file(
+                    session, img_url, "service_image", user_pk,
+                    url_to_pk, pending_files, storage_serial,
+                )
+                service_image_pks.append(svc_pk_file)
+            if include_gallery:
+                gallery_images = [
+                    img for img in salon.images
+                    if img.image_id and "logo" not in img.image_id
+                ]
+                for img in gallery_images[:6]:
+                    _plan_file(
+                        session, img.url_original, "supplier_gallery", user_pk,
+                        url_to_pk, pending_files, storage_serial,
+                    )
+        else:
+            service_image_pks = [None] * len(templates["services"])
+
+        block.extend(pending_files)
+
+        # 3. accounts.profile
         block.append(serialize_record("accounts.profile", profile_pk, {
             "user": user_pk,
             "full_name": _truncate(full_name, FIELD_LIMITS["accounts.profile"]["full_name"]),
@@ -606,6 +642,7 @@ def export_fixture(
             "is_complete": True,
         }))
 
+        # 4. suppliers.supplier
         bio = salon.description or f"{salon.name} - سالن زیبایی و آرایش عروس"
         block.append(serialize_record("suppliers.supplier", supplier_pk, {
             **_base_fields("supplier", salon.source_id),
@@ -627,6 +664,7 @@ def export_fixture(
             **_supplier_social_fields(salon.social_links, contact_phone),
         }))
 
+        # 5. suppliers.supplierphone
         if salon.phones:
             for ph_idx, salon_phone in enumerate(salon.phones[:5]):
                 ph_pk = _next_pk("supplierphone")
@@ -647,6 +685,7 @@ def export_fixture(
                 "sort_order": 0,
             }))
 
+        # 6. suppliers.supplierpersonnel
         personnel_pks: list[int] = []
         first_names = templates["personnel_first_names"]
         family_names = templates["personnel_family_names"]
@@ -675,47 +714,9 @@ def export_fixture(
                 "position": position,
             }))
 
-        if include_files:
-            gallery_images = [
-                img for img in salon.images
-                if img.image_id and "logo" not in img.image_id
-            ]
-            for g_idx, img in enumerate(gallery_images[:6]):
-                gallery_file = _cached_file_record(
-                    session,
-                    img.url_original,
-                    "supplier_gallery",
-                    user_pk,
-                    supplier_idx * 100 + g_idx,
-                    file_cache,
-                )
-                if not gallery_file:
-                    continue
-                _append_unique(block, seen_file_pks, gallery_file)
-                gi_pk = _next_pk("suppliergalleryitem")
-                block.append(serialize_record("suppliers.suppliergalleryitem", gi_pk, {
-                    **_base_fields("galleryitem", f"{salon.source_id}:{g_idx}"),
-                    "supplier": supplier_pk,
-                    "image": gallery_file["pk"],
-                    "caption": _gallery_caption(img, g_idx, gallery_captions),
-                    "sort_order": g_idx,
-                }))
-
+        # 7. catalog.service
         for s_idx, svc in enumerate(templates["services"]):
             svc_pk = _next_pk("service")
-            svc_image_pk = None
-            if include_files:
-                img_url = image_urls[s_idx % len(image_urls)] if image_urls else cover_url
-                svc_file = _cached_file_record(
-                    session,
-                    img_url,
-                    "service_image",
-                    user_pk,
-                    supplier_idx * 10 + s_idx,
-                    file_cache,
-                )
-                _append_unique(block, seen_file_pks, svc_file)
-                svc_image_pk = svc_file["pk"] if svc_file else None
             block.append(serialize_record("catalog.service", svc_pk, {
                 **_base_fields("service", f"{salon.source_id}:{svc['slug']}"),
                 "supplier": supplier_pk,
@@ -726,10 +727,11 @@ def export_fixture(
                 "price": svc["price"],
                 "duration_minutes": svc["duration_minutes"],
                 "is_active": True,
-                "image": svc_image_pk,
+                "image": service_image_pks[s_idx] if s_idx < len(service_image_pks) else None,
                 "personnel": personnel_pks[s_idx % len(personnel_pks)],
             }))
 
+        # 8. scheduling
         for weekday in sched["enabled_weekdays"]:
             wd_pk = _next_pk("weeklyday")
             block.append(serialize_record("scheduling.weeklyday", wd_pk, {

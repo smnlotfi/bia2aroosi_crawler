@@ -52,9 +52,9 @@ def main():
         help="Output fixture JSON path (default: output/suppliers_crawled.json)",
     )
     parser.add_argument(
-        "--include-files",
+        "--no-files",
         action="store_true",
-        help="Include files.file records and image FKs (avatar, cover, logo, gallery, services)",
+        help="Skip files.file records; set image FKs to null",
     )
     parser.add_argument(
         "--rebuild-export",
@@ -131,7 +131,7 @@ def main():
             province_code=province,
             include_exported=args.rebuild_export,
             mark_exported=not args.rebuild_export,
-            include_files=args.include_files,
+            include_files=not args.no_files,
         )
 
     session.close()
