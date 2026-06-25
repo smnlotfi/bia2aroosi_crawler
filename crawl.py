@@ -52,6 +52,11 @@ def main():
         help="Output fixture JSON path (default: output/suppliers_crawled.json)",
     )
     parser.add_argument(
+        "--include-files",
+        action="store_true",
+        help="Include files.file records and image FKs (avatar, cover, logo, gallery, services)",
+    )
+    parser.add_argument(
         "--rebuild-export",
         action="store_true",
         help="Export all scraped+exported salons into a fresh fixture",
@@ -126,6 +131,7 @@ def main():
             province_code=province,
             include_exported=args.rebuild_export,
             mark_exported=not args.rebuild_export,
+            include_files=args.include_files,
         )
 
     session.close()

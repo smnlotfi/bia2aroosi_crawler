@@ -166,6 +166,7 @@ def save_profile_to_db(session: Session, profile, province_code: str, city_slug:
         session.add(SalonImage(
             salon_id=salon.id,
             image_id=img.image_id,
+            caption=img.caption,
             url_original=img.url_original,
             url_gallery=img.url_gallery,
             sort_order=idx,

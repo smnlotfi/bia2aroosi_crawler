@@ -58,5 +58,7 @@
     "end_time": "21:00:00",
     "closure_reason": "تعطیلات رسمی"
   },
+  "gallery_captions": ["فضای داخلی", "نمونه کار", "محیط سالن", "اتاق آرایش", "پذیرایی", "ورودی سالن"],
+  "export_dateclosure": false,
   "default_password_hash": "pbkdf2_sha256$1000000$QGBhU9Eq8XdEY3Br5zfDoI$5RkquEgn9xbmQIPetcxl1iqUiSbSMJo16lVmeeItPwg="
 }

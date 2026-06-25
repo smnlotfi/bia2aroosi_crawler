@@ -23,6 +23,7 @@ class ProfileImage:
     image_id: str
     url_original: str
     url_gallery: Optional[str] = None
+    caption: Optional[str] = None
 
 
 @dataclass
@@ -104,6 +105,20 @@ def _parse_social(same_as: list) -> dict[str, str]:
     return links
 
 
+def _parse_gallery_captions(html: str) -> dict[str, str]:
+    captions: dict[str, str] = {}
+    for url, alt in re.findall(
+        r'data-original="([^"]+)"[^>]*alt="([^"]*)"',
+        html,
+    ):
+        if "gallery/" not in url:
+            continue
+        alt = alt.strip()
+        if alt:
+            captions[url.split("?")[0]] = alt
+    return captions
+
+
 def _parse_images_from_ld(images) -> list[ProfileImage]:
     result: list[ProfileImage] = []
     if not images:
@@ -119,10 +134,16 @@ def _parse_images_from_ld(images) -> list[ProfileImage]:
         match = re.search(r"gallery/(\d+-\d+)", content_url)
         image_id = match.group(1) if match else content_url.rsplit("/", 1)[-1]
         gallery_url = img.get("url")
+        caption = img.get("caption") or img.get("name") or img.get("description")
+        if isinstance(caption, str):
+            caption = caption.strip() or None
+        else:
+            caption = None
         result.append(ProfileImage(
             image_id=image_id,
             url_original=content_url.split("?")[0],
             url_gallery=gallery_url.split("?")[0] if gallery_url else None,
+            caption=caption,
         ))
     return result
 
@@ -176,6 +197,12 @@ def parse_profile(html: str, profile_url: str) -> ProfileData:
         images = _parse_images_from_ld(data.get("image", []))
         break
 
+    if images:
+        html_captions = _parse_gallery_captions(html)
+        for img in images:
+            if not img.caption:
+                img.caption = html_captions.get(img.url_original)
+
     meta_desc = re.search(r'<meta name="description" content="([^"]+)"', html)
     if meta_desc and not description:
         description = meta_desc.group(1)
@@ -188,8 +215,6 @@ def parse_profile(html: str, profile_url: str) -> ProfileData:
         addr_match = re.search(r"به آدرس\s+(.+?)(?:\s*$|\"\s*/>)", description)
         if addr_match:
             address = addr_match.group(1).strip().rstrip('"').rstrip("،")
-        elif "به آدرس" not in description:
-            address = description
 
     return ProfileData(
         source_id=source_id,
