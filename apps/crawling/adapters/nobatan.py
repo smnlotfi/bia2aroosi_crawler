@@ -86,10 +86,15 @@ class NobatanAdapter(BaseListingAdapter):
                 pass
 
         services = []
+        seen_titles: set[str] = set()
         for s in tree.css("[class*='service']"):
+            if s.css("[class*='service']"):
+                continue
             title = s.text(strip=True)
-            if title:
-                services.append({"title": title, "price": None})
+            if not title or title in seen_titles:
+                continue
+            seen_titles.add(title)
+            services.append({"title": title, "price": None})
 
         images = [
             img.attributes.get("src")

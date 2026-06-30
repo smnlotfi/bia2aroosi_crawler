@@ -13,6 +13,22 @@ CATEGORY_KEYWORDS: list[tuple[int, tuple[str, ...]]] = [
 ]
 
 _PRICE_RE = re.compile(r"[\d,٬۰-۹]+")
+DEFAULT_SERVICE_PRICE = "0.00"
+
+
+def split_concatenated_services(title: str) -> list[str]:
+    """Split nobatan-style blobs like 'خدمات موخدمات ناخن...' into separate titles."""
+    text = normalize_persian(title.strip())
+    if not text:
+        return []
+    if text.count("خدمات") <= 1:
+        return [text]
+    parts = []
+    for chunk in text.split("خدمات"):
+        chunk = chunk.strip()
+        if chunk:
+            parts.append(f"خدمات {chunk}")
+    return parts or [text]
 
 
 def guess_category_id(title: str) -> int:
@@ -58,24 +74,32 @@ def make_service_slug(title: str, used: set[str]) -> str:
 
 def map_services(raw_services: list, used_slugs: set[str]) -> list[dict]:
     mapped = []
+    seen_names: set[str] = set()
     for item in raw_services or []:
         if isinstance(item, dict):
             title = (item.get("title") or item.get("name") or "").strip()
             price_raw = item.get("price")
+            image_url = item.get("image_url")
         else:
             title = str(item).strip()
             price_raw = None
+            image_url = None
         if not title:
             continue
-        mapped.append(
-            {
-                "name": title[:200],
-                "slug": make_service_slug(title, used_slugs),
-                "description": "",
-                "price": parse_price_rial(price_raw),
-                "duration_minutes": 60,
-                "category_id": guess_category_id(title),
-                "image_url": item.get("image_url") if isinstance(item, dict) else None,
-            }
-        )
+        for service_title in split_concatenated_services(title):
+            normalized = normalize_persian(service_title.strip())
+            if not normalized or normalized in seen_names:
+                continue
+            seen_names.add(normalized)
+            mapped.append(
+                {
+                    "name": service_title[:200],
+                    "slug": make_service_slug(service_title, used_slugs),
+                    "description": "",
+                    "price": parse_price_rial(price_raw) or DEFAULT_SERVICE_PRICE,
+                    "duration_minutes": 60,
+                    "category_id": guess_category_id(service_title),
+                    "image_url": image_url,
+                }
+            )
     return mapped

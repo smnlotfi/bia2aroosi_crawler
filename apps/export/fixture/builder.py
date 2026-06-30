@@ -9,6 +9,7 @@ from apps.export.fixture.pk_allocator import (
 )
 from apps.export.images.downloader import DownloadedImage
 from apps.export.images.roles import assign_image_roles
+from apps.export.mappers.services import DEFAULT_SERVICE_PRICE
 
 
 def service_category_fixtures() -> list[dict]:
@@ -270,7 +271,7 @@ def build_supplier_fixtures(
                     "name": service["name"],
                     "slug": service["slug"],
                     "description": service.get("description", ""),
-                    "price": service.get("price"),
+                    "price": service.get("price") or DEFAULT_SERVICE_PRICE,
                     "duration_minutes": service.get("duration_minutes", 60),
                     "is_active": True,
                     "image": image_pk,
