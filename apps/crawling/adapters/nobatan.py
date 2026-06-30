@@ -4,6 +4,7 @@ from selectolax.parser import HTMLParser
 
 from .base import BaseListingAdapter, DiscoveredLink
 from .bia2aroosi import _empty
+from .gallery_images import pick_gallery_images
 from .json_ld import parse_item_list, parse_local_business
 from .phone_extract import extract_phone
 
@@ -96,14 +97,7 @@ class NobatanAdapter(BaseListingAdapter):
             seen_titles.add(title)
             services.append({"title": title, "price": None})
 
-        images = [
-            img.attributes.get("src")
-            for img in tree.css("img[src]")
-            if img.attributes.get("src")
-        ]
-        if ld.get("image"):
-            img = ld["image"]
-            images = img if isinstance(img, list) else [img]
+        images = pick_gallery_images(tree, ld)
 
         city = ""
         if isinstance(addr_obj, dict):

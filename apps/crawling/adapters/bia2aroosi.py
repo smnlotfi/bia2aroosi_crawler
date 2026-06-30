@@ -3,6 +3,7 @@ from urllib.parse import urljoin, urlparse
 from selectolax.parser import HTMLParser
 
 from .base import BaseListingAdapter, DiscoveredLink
+from .gallery_images import pick_gallery_images
 from .json_ld import parse_local_business
 from .phone_extract import extract_phone
 
@@ -116,14 +117,7 @@ class Bia2AroosiAdapter(BaseListingAdapter):
             }
             for s in tree.css(".service-item")
         ]
-        images = [
-            img.attributes.get("src")
-            for img in tree.css(".gallery img")
-            if img.attributes.get("src")
-        ]
-        if not images and ld.get("image"):
-            img = ld["image"]
-            images = img if isinstance(img, list) else [img]
+        images = pick_gallery_images(tree, ld)
 
         working_hours = self._parse_hours(tree)
         city = ""

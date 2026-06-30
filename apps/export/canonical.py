@@ -3,6 +3,7 @@ from decimal import Decimal
 from typing import Any
 from uuid import UUID
 
+from apps.core.constants import MAX_GALLERY_IMAGES
 from apps.crawling.models import Source
 from apps.export.mappers.hours import parse_working_hours
 from apps.export.mappers.location import resolve_location
@@ -165,6 +166,11 @@ def salon_to_canonical(
 
     slug = make_supplier_slug(display_name, city_slug, str(salon.id), used_slugs)
     service_slugs: set[str] = set()
+    image_pool = images[:MAX_GALLERY_IMAGES]
+    services = map_services(services_raw, service_slugs)
+    if image_pool:
+        for index, service in enumerate(services):
+            service["image_url"] = image_pool[index % len(image_pool)]
 
     return CanonicalSupplier(
         source_salon_id=salon.id,
@@ -181,9 +187,9 @@ def salon_to_canonical(
         whatsapp_url=f"https://wa.me/{phones[0].lstrip('+')}" if phones else "",
         average_rating=avg_rating,
         rated_service_count=rated_count,
-        services=map_services(services_raw, service_slugs),
+        services=services,
         schedule=parse_working_hours(hours_raw),
-        image_urls=images[:30],
+        image_urls=image_pool,
         thumbnail_url=normalize_image_url(
             next(
                 (p.raw_link.list_thumbnail for p in profiles if p.raw_link.list_thumbnail),

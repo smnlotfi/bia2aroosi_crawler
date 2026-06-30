@@ -134,6 +134,19 @@ def run_export(
                     if result:
                         downloaded_images[assignment.url] = result
 
+                for index, service in enumerate(canonical.services, start=1):
+                    url = service.get("image_url")
+                    if not url or url in downloaded_images:
+                        continue
+                    result = downloader.download(
+                        url,
+                        canonical.slug,
+                        f"service-{index:02d}",
+                        "service_image",
+                    )
+                    if result:
+                        downloaded_images[url] = result
+
             supplier_records = build_supplier_fixtures(
                 canonical,
                 pks,
