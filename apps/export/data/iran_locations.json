@@ -1,0 +1,41 @@
+{
+  "provinces": [
+    {"code": "07", "name": "تهران"},
+    {"code": "30", "name": "البرز"},
+    {"code": "19", "name": "گیلان"},
+    {"code": "26", "name": "قم"},
+    {"code": "04", "name": "اصفهان"},
+    {"code": "17", "name": "فارس"},
+    {"code": "13", "name": "خراسان رضوی"},
+    {"code": "21", "name": "مازندران"},
+    {"code": "10", "name": "خوزستان"},
+    {"code": "15", "name": "آذربایجان شرقی"}
+  ],
+  "cities": [
+    {"code": "07-001", "province_code": "07", "name": "تهران"},
+    {"code": "07-002", "province_code": "07", "name": "شمیرانات"},
+    {"code": "07-003", "province_code": "07", "name": "ری"},
+    {"code": "30-001", "province_code": "30", "name": "کرج"},
+    {"code": "30-002", "province_code": "30", "name": "فردیس"},
+    {"code": "19-004", "province_code": "19", "name": "رشت"},
+    {"code": "26-002", "province_code": "26", "name": "قم"},
+    {"code": "04-001", "province_code": "04", "name": "اصفهان"},
+    {"code": "17-001", "province_code": "17", "name": "شیراز"},
+    {"code": "13-001", "province_code": "13", "name": "مشهد"},
+    {"code": "21-001", "province_code": "21", "name": "ساری"},
+    {"code": "10-001", "province_code": "10", "name": "اهواز"},
+    {"code": "15-001", "province_code": "15", "name": "تبریز"}
+  ],
+  "city_slugs": {
+    "tehran": {"province_code": "07", "city_code": "07-001"},
+    "karaj": {"province_code": "30", "city_code": "30-001"},
+    "rasht": {"province_code": "19", "city_code": "19-004"},
+    "qom": {"province_code": "26", "city_code": "26-002"},
+    "isfahan": {"province_code": "04", "city_code": "04-001"},
+    "shiraz": {"province_code": "17", "city_code": "17-001"},
+    "mashhad": {"province_code": "13", "city_code": "13-001"},
+    "sari": {"province_code": "21", "city_code": "21-001"},
+    "ahvaz": {"province_code": "10", "city_code": "10-001"},
+    "tabriz": {"province_code": "15", "city_code": "15-001"}
+  }
+}
