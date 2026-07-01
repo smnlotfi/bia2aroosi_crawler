@@ -43,6 +43,7 @@ class CanonicalSupplier:
     schedule: list[dict] = field(default_factory=list)
     image_urls: list[str] = field(default_factory=list)
     thumbnail_url: str = ""
+    user_phone: str = ""
     source_profiles: list[str] = field(default_factory=list)
 
 

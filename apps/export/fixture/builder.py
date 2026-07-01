@@ -69,6 +69,32 @@ def _decimal_str(value: Decimal | None) -> str | None:
     return str(value)
 
 
+def _register_file(
+    records: list[dict],
+    url_to_pk: dict[str, int],
+    url: str,
+    pk: int,
+    downloaded: DownloadedImage,
+    purpose: str,
+) -> int:
+    """Create one files.file row per URL; reuse PK when roles share the same image."""
+    if url in url_to_pk:
+        return url_to_pk[url]
+    dl = DownloadedImage(
+        url=downloaded.url,
+        storage_key=downloaded.storage_key,
+        absolute_path=downloaded.absolute_path,
+        original_name=downloaded.original_name,
+        mime_type=downloaded.mime_type,
+        size_bytes=downloaded.size_bytes,
+        checksum=downloaded.checksum,
+        purpose=purpose,
+    )
+    records.append(_file_record(pk, dl))
+    url_to_pk[url] = pk
+    return pk
+
+
 def build_supplier_fixtures(
     canonical: CanonicalSupplier,
     pks: SupplierPks,
@@ -84,38 +110,34 @@ def build_supplier_fixtures(
     cover_pk = None
     logo_pk = None
     gallery_pairs: list[tuple[int, DownloadedImage]] = []
+    url_to_pk: dict[str, int] = {}
 
     gallery_i = 0
     for assignment in assign_image_roles(canonical):
         downloaded = downloaded_images.get(assignment.url)
         if not downloaded:
             continue
-        dl = DownloadedImage(
-            url=downloaded.url,
-            storage_key=downloaded.storage_key,
-            absolute_path=downloaded.absolute_path,
-            original_name=downloaded.original_name,
-            mime_type=downloaded.mime_type,
-            size_bytes=downloaded.size_bytes,
-            checksum=downloaded.checksum,
-            purpose=assignment.purpose,
-        )
         if assignment.purpose == "avatar":
-            avatar_pk = pks.avatar_file
-            records.append(_file_record(avatar_pk, dl))
+            avatar_pk = _register_file(
+                records, url_to_pk, assignment.url, pks.avatar_file, downloaded, assignment.purpose
+            )
         elif assignment.purpose == "supplier_logo":
-            logo_pk = pks.logo_file
-            records.append(_file_record(logo_pk, dl))
+            logo_pk = _register_file(
+                records, url_to_pk, assignment.url, pks.logo_file, downloaded, assignment.purpose
+            )
         elif assignment.purpose == "supplier_cover":
-            cover_pk = pks.cover_file
-            records.append(_file_record(cover_pk, dl))
+            cover_pk = _register_file(
+                records, url_to_pk, assignment.url, pks.cover_file, downloaded, assignment.purpose
+            )
         else:
             gallery_i += 1
             file_pk = 20400 + (supplier_n * 100) + gallery_i
-            gallery_pairs.append((file_pk, dl))
-            records.append(_file_record(file_pk, dl))
+            file_pk = _register_file(
+                records, url_to_pk, assignment.url, file_pk, downloaded, assignment.purpose
+            )
+            gallery_pairs.append((file_pk, downloaded))
 
-    primary_phone = canonical.phones[0]
+    primary_phone = canonical.user_phone or canonical.phones[0]
     email = f"{canonical.slug}@import.local"
 
     records.append(
@@ -242,20 +264,17 @@ def build_supplier_fixtures(
         service_index += 1
         service_pk = 60000 + (supplier_n * 100) + service_index
         image_pk = None
-        if service.get("image_url") and service["image_url"] in downloaded_images:
+        image_url = service.get("image_url")
+        if image_url and image_url in downloaded_images:
             image_pk = 20300 + (supplier_n * 100) + service_index
-            dl = downloaded_images[service["image_url"]]
-            dl_copy = DownloadedImage(
-                url=dl.url,
-                storage_key=dl.storage_key,
-                absolute_path=dl.absolute_path,
-                original_name=dl.original_name,
-                mime_type=dl.mime_type,
-                size_bytes=dl.size_bytes,
-                checksum=dl.checksum,
-                purpose="service_image",
+            image_pk = _register_file(
+                records,
+                url_to_pk,
+                image_url,
+                image_pk,
+                downloaded_images[image_url],
+                "service_image",
             )
-            records.append(_file_record(image_pk, dl_copy))
 
         records.append(
             {

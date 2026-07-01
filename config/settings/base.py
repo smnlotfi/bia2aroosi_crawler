@@ -95,6 +95,16 @@ CELERY_TASK_SOFT_TIME_LIMIT = 90
 CELERY_TASK_DEFAULT_RETRY_DELAY = 30
 CELERY_WORKER_PREFETCH_MULTIPLIER = 1
 CELERY_TASK_ACKS_LATE = True
+# Link discovery paginates two full listing sites with throttled HTTP — needs much
+# more time than a single scrape. Override via env if a city has very large listings.
+DISCOVERY_TASK_SOFT_TIME_LIMIT = int(os.environ.get("DISCOVERY_TASK_SOFT_TIME_LIMIT", "900"))
+DISCOVERY_TASK_TIME_LIMIT = int(os.environ.get("DISCOVERY_TASK_TIME_LIMIT", "960"))
+CELERY_TASK_ANNOTATIONS = {
+    "apps.crawling.tasks.discover_links_task": {
+        "soft_time_limit": DISCOVERY_TASK_SOFT_TIME_LIMIT,
+        "time_limit": DISCOVERY_TASK_TIME_LIMIT,
+    },
+}
 CELERY_TASK_ROUTES = {
     "apps.crawling.tasks.scrape_profile": {"queue": "scraping"},
     "apps.crawling.tasks.run_matching_task": {"queue": "default"},

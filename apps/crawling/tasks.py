@@ -1,5 +1,6 @@
 import uuid
 
+from billiard.exceptions import SoftTimeLimitExceeded
 from celery import chord, group, shared_task
 from django.db import transaction
 
@@ -47,6 +48,14 @@ def discover_links_task(self, crawl_job_id):
     job.save(update_fields=["status"])
     try:
         run_link_discovery(job)
+    except SoftTimeLimitExceeded:
+        job.status = CrawlJob.Status.FAILED
+        job.error_message = (
+            "Link discovery exceeded time limit. "
+            "Increase DISCOVERY_TASK_SOFT_TIME_LIMIT or reduce listing scope."
+        )
+        job.save(update_fields=["status", "error_message"])
+        raise
     except Exception as exc:
         job.status = CrawlJob.Status.FAILED
         job.error_message = str(exc)

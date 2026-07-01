@@ -9,6 +9,7 @@ from apps.export.fixture.pk_allocator import PkAllocator
 from apps.export.fixture.validators import validate_canonical, validate_fixture_records
 from apps.export.images.downloader import ImageDownloader
 from apps.export.images.roles import assign_image_roles
+from apps.export.mappers.phone import assign_user_login_phone
 from apps.salons.models import Salon
 
 
@@ -92,6 +93,7 @@ def run_export(
     salons = _salons_for_job(job, match_statuses)
     allocator = PkAllocator()
     used_slugs: set[str] = set()
+    claimed_user_phones: set[str] = set()
     all_records: list[dict] = []
     manifest_suppliers: list[dict] = []
     skipped: list[dict] = []
@@ -119,6 +121,10 @@ def run_export(
 
             _, pks = allocator.next_supplier()
             pks.phones = [allocator.next_phone_pk() for _ in canonical.phones]
+            canonical.user_phone = assign_user_login_phone(
+                canonical.phones[0], pks.user, claimed_user_phones
+            )
+            login_is_placeholder = canonical.user_phone != canonical.phones[0]
 
             downloaded_images: dict = {}
             if download_images:
@@ -163,6 +169,9 @@ def run_export(
                     "display_name": canonical.display_name,
                     "sources": canonical.source_profiles,
                     "image_count": len(downloaded_images),
+                    "user_phone": canonical.user_phone,
+                    "contact_phone": canonical.phones[0],
+                    "user_phone_is_placeholder": login_is_placeholder,
                 }
             )
 
