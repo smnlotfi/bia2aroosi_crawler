@@ -11,6 +11,41 @@ from .phone_extract import extract_phone
 _NOBATAN_SKIP_PREFIXES = frozenset({"karaj", "page"})
 
 
+def _extract_nobatan_services(tree: HTMLParser) -> list[dict]:
+    """Parse salon-specific service chips from the Nobatan profile page.
+
+  Nobatan renders the booking-modal service tags in ``.row-tag-services2`` on the
+  profile HTML itself (the same chips shown after clicking a category in the modal).
+  The old ``[class*='service']`` + descendant-skip approach always returned [] because
+  selectolax's ``css()`` matches the element itself, so every node was skipped.
+    """
+    services: list[dict] = []
+    seen_titles: set[str] = set()
+
+    for link in tree.css(".row-tag-services2 .tag-services2.tag-subservices a"):
+        href = link.attributes.get("href", "")
+        title = link.text(strip=True)
+        if not title or title in seen_titles:
+            continue
+        if "beauty-salons" in href:
+            continue
+        seen_titles.add(title)
+        services.append({"title": title, "price": None})
+
+    if services:
+        return services
+
+    for tag in tree.css(".carousel-tag-services .tag-services.tag-subservices"):
+        img = tag.css_first("img[title]")
+        title = (img.attributes.get("title") if img else None) or tag.text(strip=True)
+        if not title or title in seen_titles:
+            continue
+        seen_titles.add(title)
+        services.append({"title": title, "price": None})
+
+    return services
+
+
 def _is_nobatan_profile_url(url: str) -> bool:
     path = urlparse(url).path.strip("/")
     parts = path.split("/")
@@ -86,16 +121,7 @@ class NobatanAdapter(BaseListingAdapter):
             except (TypeError, ValueError):
                 pass
 
-        services = []
-        seen_titles: set[str] = set()
-        for s in tree.css("[class*='service']"):
-            if s.css("[class*='service']"):
-                continue
-            title = s.text(strip=True)
-            if not title or title in seen_titles:
-                continue
-            seen_titles.add(title)
-            services.append({"title": title, "price": None})
+        services = _extract_nobatan_services(tree)
 
         images = pick_gallery_images(tree, ld)
 
