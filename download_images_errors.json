@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://www.bia2aroosi.com/images/service/bride.png",
+    "path": "images/_shared/bride.png",
+    "error": "IncompleteRead(5982 bytes read, 2698 more expected)"
+  },
+  {
+    "url": "https://www.bia2aroosi.com/gallery/91428-141696.jpg",
+    "path": "images/91428-fereshteh/gallery/03.jpg",
+    "error": "The read operation timed out"
+  },
+  {
+    "url": "https://www.bia2aroosi.com/gallery/69370-105340.jpg",
+    "path": "images/salon-sangtarash-karaj/gallery/13.jpg",
+    "error": "IncompleteRead(202965 bytes read, 9122 more expected)"
+  }
+]

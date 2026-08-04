@@ -6,12 +6,6 @@ __pycache__/
 venv/
 .env
 
-# Django
-staticfiles/
-*.sqlite3
-db.sqlite3
-*/media
-
 # IDE
 .idea/
 .vscode/
@@ -19,3 +13,4 @@ db.sqlite3
 
 # OS
 .DS_Store
+/images
