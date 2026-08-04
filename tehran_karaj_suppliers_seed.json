@@ -5,7 +5,7 @@
       "slug": "keratin-arezosaadat",
       "bio": "کراتین و فر آرزو سعادت تهران با مدیریت آرزو سعادت به آدرس شهرک غرب، پونک",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/keratin-arezosaadat/gallery/01.jpg",
       "address_line": "شهرک غرب ، پونک",
       "province_code": "TH",
       "city_code": "tehran",
@@ -72,6 +72,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.83,
+      "rated_service_count": 3,
       "services": [
         {
           "name": "خدمات مو",
@@ -81,7 +83,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/keratin-arezosaadat/"
@@ -91,7 +96,7 @@
       "slug": "84575-opal-beauty-mansion",
       "bio": "عمارت زیبایی اوپال مجموعه ای لوکس و بینظیر به متراژ 1400 متر با دیزاینی خاص و منحصر به فرد و لوکیشین مخصوص عکاسی عروس،با مجوز رسمی از اتحادیه صنف آرایشگران با هدف ارائه بهترین خدمات با برترین و مجرب ترین پرسنل در زمینه زیبایی در خدمت شما بانوان محترم میباشد.🌸_________________________________⚜️👰🏼 عروس خانم های عزیز عمارت زیبایی اوپال در لانژ اختصاصی و محیطی Vip و Cip پذیرایی شده و خدمات ویژه دریافت میکنند⚜️👰🏼_________________________________✨✨✨خدمات عمارت زیبایی اوپال شامل:▫️لاین Vip و Cip عروس (همرا با سرو صبحانه در لانژ اختصاصی عمارت)▫️لاین vip میکاپ و شینیون همراه، لاین میکاپ و شینیون▫️لاین تخصصی رنگ و لایت، لاین کراتین و احیا مو▫️لاین تخصصی ناخن، لاین پدیکور ریلکسی و درمانی و کف سابی▫️لاین آرایش دائم▫️لاین اکستنشن مژه، مژه موقت، لیفت و لمینیت مژه و ابرو▫️لاین بافت مو، لاین اکستنشن مو▫️لاین کوپ و کوتاهی مو▫️لاین اصلاح ابرو، وکس و بند▫️لاین درمانی و پاکسازی پوست▫️لاین ماساژ📚آموزش تخصصی تمامی لاین های زیبایی با برترین اساتید و پشتیبانی📚",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/84575-opal-beauty-mansion/gallery/01.jpg",
       "address_line": "انتهای اتوبان نواب،دور رینگ بوستان ولایت(خروجی شهرک شریعتی)،شهید عبدی،خیابان مهران،برج اوپال،عمارت زیبایی اوپال",
       "province_code": "TH",
       "city_code": "tehran",
@@ -142,6 +147,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 3.79,
+      "rated_service_count": 14,
       "services": [
         {
           "name": "لاین Vip و Cip عروس (همرا با سرو صبحانه در لانژ اختصاصی عمارت)",
@@ -150,8 +157,11 @@
           "price": null,
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
-          "image": "",
-          "personnel": []
+          "image": "/_shared/bride.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین vip میکاپ و شینیون همراه",
@@ -159,9 +169,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات میکاپ و گریم",
-          "image": "",
-          "personnel": []
+          "category": "لاین vip میکاپ و شینیون همراه",
+          "image": "/_shared/makeup.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین میکاپ و شینیون",
@@ -169,9 +182,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات میکاپ و گریم",
-          "image": "",
-          "personnel": []
+          "category": "لاین میکاپ و شینیون",
+          "image": "/_shared/makeup.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین تخصصی رنگ و لایت",
@@ -179,9 +195,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مو",
-          "image": "",
-          "personnel": []
+          "category": "لاین تخصصی رنگ و لایت",
+          "image": "/_shared/hair.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین کراتین و احیا مو",
@@ -189,9 +208,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مو",
-          "image": "",
-          "personnel": []
+          "category": "لاین کراتین و احیا مو",
+          "image": "/_shared/hair.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین تخصصی ناخن",
@@ -199,9 +221,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات ناخن",
-          "image": "",
-          "personnel": []
+          "category": "لاین تخصصی ناخن",
+          "image": "/_shared/nail.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین پدیکور ریلکسی و درمانی و کف سابی",
@@ -210,8 +235,11 @@
           "price": null,
           "duration_minutes": null,
           "category": "خدمات ناخن",
-          "image": "",
-          "personnel": []
+          "image": "/_shared/nail.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین آرایش دائم",
@@ -219,9 +247,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات میکاپ و گریم",
-          "image": "",
-          "personnel": []
+          "category": "لاین آرایش دائم",
+          "image": "/_shared/makeup.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین اکستنشن مژه",
@@ -229,9 +260,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مژه و ابرو",
-          "image": "",
-          "personnel": []
+          "category": "لاین اکستنشن مژه",
+          "image": "/_shared/eyebrow.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "مژه موقت",
@@ -239,9 +273,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مژه و ابرو",
-          "image": "",
-          "personnel": []
+          "category": "مژه موقت",
+          "image": "/_shared/eyebrow.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لیفت و لمینیت مژه و ابرو",
@@ -249,9 +286,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مژه و ابرو",
-          "image": "",
-          "personnel": []
+          "category": "لیفت و لمینیت مژه و ابرو",
+          "image": "/_shared/eyebrow.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین بافت مو",
@@ -259,9 +299,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مو",
-          "image": "",
-          "personnel": []
+          "category": "لاین بافت مو",
+          "image": "/_shared/hair.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین اکستنشن مو",
@@ -269,9 +312,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مو",
-          "image": "",
-          "personnel": []
+          "category": "لاین اکستنشن مو",
+          "image": "/_shared/hair.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین کوپ و کوتاهی مو",
@@ -279,9 +325,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مو",
-          "image": "",
-          "personnel": []
+          "category": "لاین کوپ و کوتاهی مو",
+          "image": "/_shared/hair.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین اصلاح ابرو",
@@ -289,9 +338,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مژه و ابرو",
-          "image": "",
-          "personnel": []
+          "category": "لاین اصلاح ابرو",
+          "image": "/_shared/eyebrow.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "وکس و بند",
@@ -299,9 +351,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات عمومی",
-          "image": "",
-          "personnel": []
+          "category": "وکس و بند",
+          "image": "/_shared/pinkibook_icon.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین درمانی و پاکسازی پوست",
@@ -309,9 +364,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات پوست و زیبایی",
-          "image": "",
-          "personnel": []
+          "category": "لاین درمانی و پاکسازی پوست",
+          "image": "/_shared/skin-beauty.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین ماساژ",
@@ -319,9 +377,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات پوست و زیبایی",
-          "image": "",
-          "personnel": []
+          "category": "لاین ماساژ",
+          "image": "/_shared/skin-beauty.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/84575/"
@@ -331,7 +392,7 @@
       "slug": "nazhvabeauty",
       "bio": "سالن زیبایی ناژوآ با محیطی مدرن و مینیمال، تیم حرفه‌ای و به‌روزترین متدهای زیبایی، تجربه‌ای متفاوت و لوکس برای بانوان خلق می‌کند.در ناژوآ، ما به زیبایی طبیعی، وقار زنانه و ماندگاری کیفیت باور داریم.خدمات ویژه ما:•\tپکیج‌های اختصاصی عروس•\tمیکاپ حرفه‌ای و  استایل مو•\tلاین تخصصی ناخن و پدیکور•\tکوتاهی تخصصی مو•       کراتین و پروتئین تراپی و بوتاکس تخصصی•\tخدمات مژه و ابرو•      اکستنشن و بافت موچرا ناژوآ؟•\tاستفاده از برندهای اصل و پریمیوم•\tتوجه کامل به بهداشت و آرامش مراجعین•\tپرسنل و مدرسین متخصص•\tلوکیشن دسترسی‌پذیر در اندرزگوهر حضور در ناژوآ، یک تجربه‌ی به‌یادماندنی‌ست.ناژوآ ، درخشش زنان استوار",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/nazhvabeauty/gallery/01.jpg",
       "address_line": "تهران اندرزگو بین قیطریه و کاوه بعد از کوچه تابان پلاک 69 طبقه اول",
       "province_code": "TH",
       "city_code": "tehran",
@@ -422,6 +483,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.74,
+      "rated_service_count": 8,
       "services": [
         {
           "name": "پکیج‌های اختصاصی عروس",
@@ -429,9 +492,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات ویژه عروس",
-          "image": "",
-          "personnel": []
+          "category": "پکیج‌های اختصاصی عروس",
+          "image": "/_shared/bride.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "میکاپ حرفه‌ای و  استایل مو",
@@ -440,8 +506,11 @@
           "price": null,
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
-          "image": "",
-          "personnel": []
+          "image": "/_shared/makeup.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "لاین تخصصی ناخن و پدیکور",
@@ -449,9 +518,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات ناخن",
-          "image": "",
-          "personnel": []
+          "category": "لاین تخصصی ناخن و پدیکور",
+          "image": "/_shared/nail.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "کوتاهی تخصصی مو",
@@ -459,9 +531,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مو",
-          "image": "",
-          "personnel": []
+          "category": "کوتاهی تخصصی مو",
+          "image": "/_shared/hair.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "کراتین و پروتئین تراپی و بوتاکس تخصصی",
@@ -469,9 +544,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مو",
-          "image": "",
-          "personnel": []
+          "category": "کراتین و پروتئین تراپی و بوتاکس تخصصی",
+          "image": "/_shared/hair.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -480,8 +558,11 @@
           "price": null,
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
-          "image": "",
-          "personnel": []
+          "image": "/_shared/eyebrow.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "اکستنشن و بافت مو",
@@ -489,9 +570,12 @@
           "description": "",
           "price": null,
           "duration_minutes": null,
-          "category": "خدمات مو",
-          "image": "",
-          "personnel": []
+          "category": "اکستنشن و بافت مو",
+          "image": "/_shared/hair.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/nazhvabeauty/"
@@ -501,7 +585,7 @@
       "slug": "89670-parisa-babaei",
       "bio": "سالن پریسا بابایی یکی از مجهزترین سالن های زیبایی در شمال تهران است که خدمات متنوعی را در زمینه های مختلف ارائه می دهد مانند: رنگ و لایت، پروتئین تراپی، خدمات ناخن، شیدینگ لب، میکروبلیدینگ، فیشیال، ماساژ، میکاپ و شنیون و … ارائه می دهدسالن زیبایی پریسا بابایی به دلیل خدمات متنوع، محیط آرام و استفاده از محصولات با کیفیت، توانسته است نظر بسیاری از مشتریان را جلب کند. پرسنل سالن پریسا بابایی که افرادی متخصص و مجرب هستند، تغییرات مورد نیاز شما را با دقت انجام می دهند تا شما بهترین احساس را از ظاهر خود داشته باشید.ما در سالن زیبایی پریسا بابایی بر این باوریم که زیبایی هر فرد منحصر به فرد است و هدف ما برجسته کردن این زیبایی طبیعی با استفاده از تکنیک‌ها و بهترین متریال روز است. خدمات ما در سالن پریسا بابایی شامل انواع آرایش‌های حرفه‌ای، خدمات مراقبتی پوست و مو، رنگ و کوتاهی مو و مشاوره‌های تخصصی در زمینه زیبایی است.",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/89670-parisa-babaei/gallery/01.jpg",
       "address_line": "تهران، زعفرانیه، مرکز خرید پالادیوم ،برج شمالی،واحد 903",
       "province_code": "TH",
       "city_code": "tehran",
@@ -588,6 +672,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.78,
+      "rated_service_count": 5,
       "services": [
         {
           "name": "خدمات مو",
@@ -597,7 +683,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -607,7 +696,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -617,7 +709,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -627,7 +722,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -637,7 +735,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -647,7 +748,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/89670/"
@@ -657,7 +761,7 @@
       "slug": "50334-sara-madadi",
       "bio": "استفاده از برند های مک و گریماس،کار با مواد از بهترین برند های اورآل،بس،اولیومرکز تخصصی کراتینه و احیای مو.سالن مجهز به پدیکور و ناخن کارهای حرفه ای می باشد.پکیج های متنوع عروسپکیج های فرمالیته و نامزدیو کلیه خدمات زیبایی(قرینه سازی ابرو،کوپ مو،و....) در این سالنپیج های اینستاگرام ما : saramadadi_beautysalonSaramadadi.beautylandبا مدیریت خانم مددی",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/50334-sara-madadi/gallery/01.jpg",
       "address_line": "انتهای اشرفی اصفهانی،سیمون بولیوار،ابتدای خیابان معین پلاک 13 واحد 2",
       "province_code": "TH",
       "city_code": "tehran",
@@ -804,6 +908,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.05,
+      "rated_service_count": 20,
       "services": [
         {
           "name": "خدمات مو",
@@ -813,7 +919,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -823,7 +932,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -833,7 +945,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -843,7 +958,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -853,7 +971,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -863,7 +984,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/50334/"
@@ -873,7 +997,7 @@
       "slug": "88208-italai-shakibafar",
       "bio": "سالن عروس آی تای شکیبافر تمام تلاش خود را دارد تا بتواند بهترین میکاپ و خدمات را به عروس های عزیز و بانوان محترم ارائه کندسالن زیبایی آی تای همراه با کافه ی مجهز دارای جای پارک عالی با محیطی دنج در خدمت شماست.سالن زیبایی آی تای بهترین متریال ممکن را مورد مصرف قرار می دهد.",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/88208-italai-shakibafar/gallery/01.jpg",
       "address_line": "نیاوران، خیابان مژده، انتهای مژده، خیابان الفت، بن بست قوامیان، پلاک 2",
       "province_code": "TH",
       "city_code": "tehran",
@@ -968,6 +1092,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 5.0,
+      "rated_service_count": 1,
       "services": [
         {
           "name": "خدمات مو",
@@ -977,7 +1103,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -987,7 +1116,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -997,7 +1129,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -1007,7 +1142,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -1017,7 +1155,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -1027,7 +1168,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/88208/"
@@ -1037,7 +1181,7 @@
       "slug": "moonbeauty",
       "bio": "✨ سالن زیبایی مون‌بیوتی | Moon Beauty ✨15 سال تجربه‌ی درخشان در دنیای زیبایی، مراقبت و درخشش بانوان 💫در مون‌بیوتی، زیبایی فقط ظاهر نیست؛ ما باور داریم هر زن، نوری درون خودش دارد و ما اینجا هستیم تا اون نور رو با ظرافت و عشق نمایان کنیم 🌙💖💇‍♀️ تمام لاین‌های تخصصی زیبایی در یک مجموعه‌ی کامل:• رنگ، لایت، آمبره، بالیاژ و سان‌لایت با جدیدترین تکنیک‌های 2025• کراتین، بوتاکس و احیای مو با برندهای برتر جهانی• کوتاهی و کوپ‌های ژورنالی، براشینگ و شینیون حرفه‌ای• خدمات تخصصی ناخن، کاشت، کاور، دیزاین و لمینت• میکاپ و گریم عروس با متد روز اروپا و برندهای اصل• فیشیال، پاکسازی، آبرسانی و جوانسازی پوست با دستگاه‌های حرفه‌ای• وکس صورت، اصلاح ابرو و فرم‌دهی تخصصی چهره• 💆‍♀️ ماساژ تایلندی، ریلکسی و درمانی برای رفع خستگی و استرس• 💫 کاشت و اکستنشن مژه با ماندگاری بالا و طراحی طبیعی یا اسپرت• ✨ لیفت و لمینت ابرو و مژه برای درخشش طبیعی و حالت زیبا بدون نیاز به آرایش روزانه🌸 محیطی آرام، شیک و کاملاً بهداشتی🌸 استفاده از مواد اورجینال و برندهای حرفه‌ای جهانی🌸 مشاوره رایگان قبل از انجام خدمات🌸 تیمی از متخصصان با سابقه و عاشق کارشون🎀 تخفیف ویژه‌ی پاییز 1404:20٪ تخفیف خدمات رنگ و لایت10٪ تخفیف ماساژ، فیشیال و لیفت ابرو و مژه تا پایان ماه جاری ✨📍 آدرس: تهران –سهروردی شمالی📞 رزرو نوبت و مشاوره: 09127111877📱 اینستاگرام: @mon_beautylounge",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/moonbeauty/gallery/01.jpg",
       "address_line": "سهروردی شمالی کاووسی فر میزای زینالی غربی پلاک 117 (شمالی) &#171;تابلو سالن مون بیوتی &#187; واحد 2 طبقه اول",
       "province_code": "TH",
       "city_code": "tehran",
@@ -1124,6 +1268,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": null,
+      "rated_service_count": null,
       "services": [
         {
           "name": "خدمات مو",
@@ -1133,7 +1279,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -1143,7 +1292,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -1153,7 +1305,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -1163,7 +1318,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -1173,7 +1331,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -1183,7 +1344,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/moonbeauty/"
@@ -1193,7 +1357,7 @@
       "slug": "91428-fereshteh",
       "bio": "میکاپ و شینیونخدمات کراتین و پروتئین و احیای موخدمات رنگ و هایلایت موخدمات کاشت و ترمیم ناخنخدمات کاشت اکستنشن و موقت مژهخدمات اکستنشن موخدمات بافت موخدمات فیشال و پاکسازی صورتخدمات پدیکورخدمات آرایش دائم شیدینگ لب و میکرو بلیدینگاصلاح صورت و ابرو  وکس صورتموخوره گیریپکیج های سالنپکیج ویژه خدمات ناخن و مژه با تخفیف ویژهپک میکاپ شینیون با تخفیف ویژهافر و تخفیفتخفیف ویژه برای مشتریانی که از بیا تو عروسی تماس بگیرن",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/91428-fereshteh/gallery/01.jpg",
       "address_line": "تهران اسلامشهر خیابان باغ فیض کوچه 2 (دیلمانی نژاد ) پلاک 8 طبقه سوم واحد 5 سالن زیبایی فرشته",
       "province_code": "TH",
       "city_code": "tehran",
@@ -1284,6 +1448,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": null,
+      "rated_service_count": null,
       "services": [
         {
           "name": "خدمات مو",
@@ -1293,7 +1459,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -1303,7 +1472,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -1313,7 +1485,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -1323,7 +1498,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -1333,7 +1511,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -1343,7 +1524,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/91428/"
@@ -1353,7 +1537,7 @@
       "slug": "38415-narsi",
       "bio": "آرایشگاه نرسی سنندج با مدیریت خانم ارزمی به آدرس مبارک آباد نرسیده به میدان اوراز مقابل برج هیوالرد",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/_shared/pinkibook_icon.png",
       "address_line": "زعفرانیه روبروی پالادیوم",
       "province_code": "TH",
       "city_code": "tehran",
@@ -1375,6 +1559,8 @@
       ],
       "gallery_items": [],
       "personnel": [],
+      "average_rating": 4.36,
+      "rated_service_count": 17,
       "services": [
         {
           "name": "خدمات مو",
@@ -1384,7 +1570,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -1394,7 +1583,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -1404,7 +1596,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -1414,7 +1609,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -1424,7 +1622,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -1434,7 +1635,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/38415/"
@@ -1444,7 +1648,7 @@
       "slug": "97388-shaya-tehranpars",
       "bio": "شایا بیوتی؛ جایی که زیبایی با آرامش معنا می‌شهتا حالا شده بعد از یه هفته شلوغ و پر از استرس، دنبال جایی بگردی که نه تنها ظاهر، بلکه حال دلت رو هم خوب کنه؟ تو شایا بیوتی، ما دقیقاً همین فضا رو برات ساختیم. به عنوان یه سالن زیبایی در تهرانپارس که فرق می‌کنه، اینجا فقط قرار نیست موهات رنگ بگیره یا ناخنات دیزاین بشه؛ قراره یه تجربه کامل از آرامش و زیبایی رو حس کنی. تیم ما از بهترین لایت‌مسترها، بیوتی‌تراپیست‌ها و متخصصان پوست و مو تشکیل شده که هر کدومشون عاشق کارشون هستن و این عشق رو تو نتیجه کار می‌بینی.همه خدمات زیبایی، با بالاترین کیفیتاز وقتی وارد سالن می‌شی تا وقتی با لبخند از در میری بیرون، همه چی حساب شده‌ست. کراتین و احیای مو که موهات رو زنده می‌کنه، فیشیال تخصصی که پوستت رو مثل نوزاد نرم می‌کنه، کاشت و دیزاین ناخن با جدیدترین تکنیک‌ها، یا میکاپ عروس و مهمونی که تا صبح تکون نمی‌خوره - همه اینا رو تو یه محیط لوکس و دنج تو قنات کوثر برات فراهم کردیم. ما معتقدیم خانم‌های شرق تهران لایق بهترین‌ها هستن، به همین خاطره که از مواد درجه یک تا تجهیزات به‌روز، همه چی رو برات آماده کردیم.قبل از هر کاری، با هم حرف می‌زنیماینجا قرار نیست چیزی بهت تحمیل بشه. قبل از شروع هر خدماتی، یه مشاوره رایگان و دوستانه داریم تا دقیقاً بفهمیم چی می‌خوای و چی بهت میاد. جنس موهات، نوع پوستت، سبک استایلت- همه اینا رو بررسی می‌کنیم تا بهترین پیشنهاد رو بهت بدیم. اگه کنجکاوی بدونی چرا مراجعین ما همیشه با لبخند و اعتمادبه‌نفس از در میرن بیرون، کافیه یه سر به shayabeauty.ir بزنی یا همین الان تماس بگیری. منتظرتیم تا با هم یه روز خاص رو بسازیم برای آن لحظه‌ای که با لبخند به خودت نگاه می‌کنی!",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/_shared/pinkibook_icon.png",
       "address_line": "تهرانپارس، قنات کوثر، بلوار مطهری، نبش کوچه هفتم مرکزی (اورعی)، پلاک 1 طبقه 1 واحد 1، سالن زیبایی شا",
       "province_code": "TH",
       "city_code": "tehran",
@@ -1466,7 +1670,23 @@
       ],
       "gallery_items": [],
       "personnel": [],
-      "services": [],
+      "average_rating": null,
+      "rated_service_count": null,
+      "services": [
+        {
+          "name": "خدمات عمومی",
+          "slug": "خدمات-عمومی",
+          "description": "",
+          "price": null,
+          "duration_minutes": null,
+          "category": "خدمات عمومی",
+          "image": "/_shared/pinkibook_icon.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
+        }
+      ],
       "source_profile_url": "https://www.bia2aroosi.com/97388/"
     },
     {
@@ -1474,7 +1694,7 @@
       "slug": "54804-beauty-queen",
       "bio": "سالن زیبایی بیوتی کوئینارائه دهنده ی انواع خدمات زیبایی و آرایشی متفاوت در منطقه🔺مانیکور و پدیکور تخصصی و حرفه ای VIP🔺مشاوره و اجرای انواع رنگ موها توسط کارشناس(دکلره،لایت،آمبره،سامبره،بالیاژ،...)🔺انواع کوپ های ژورنالی🔺انواع براشینگ و شینیون های حرفه ای🔺ویتامینه و احیاء موهای آسیب دیده کراتین،المنت،ریباندینگ و پلکس تراپی و ...🔺لیفت ابرو و مژه و  انواع اکستنشن مژه(کلاسیک،والیوم،مگاوالیوم و...)🔺میکاپ حرفه ای توسط برترین ها🔺پاکسازی حرفه ای پوست🔺اصلاح و ابرو و وکس با قیمتی باورنکردنی🔺اپلاسیون حرفه ای با بیش از 10سال سابقه در منطقه🔺انواع ماساژ ها(درمانی و ریلکسی و ...)🔺آکادمی تخصصی مژه زیر نظر برترین اساتید بین المللی با اعطای مدرک های معتبر و قابل ریجستریجهت رزرو وقت با شماره های زیر تماس بگیرید2249837609120302644با مدیریت خانم ابوالفتحی",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/54804-beauty-queen/gallery/01.jpg",
       "address_line": "بلوار ارتش بلوار مژدی خیابان  احمدلو کوچه رز",
       "province_code": "TH",
       "city_code": "tehran",
@@ -1501,6 +1721,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.2,
+      "rated_service_count": 1,
       "services": [
         {
           "name": "خدمات مو",
@@ -1510,7 +1732,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -1520,7 +1745,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -1530,7 +1758,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -1540,7 +1771,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -1550,7 +1784,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -1560,7 +1797,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/54804/"
@@ -1570,7 +1810,7 @@
       "slug": "91425-salmaz-aghajani",
       "bio": "لاین تخصصی میکاپ با مشاوره رایگانمیکاپ شنیون فیشیال پوستدر منطقه پاسداران شمال تهراناستفاده از بهترین مواد و متریالو بروزترین تکنیک های روز دنیا",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/91425-salmaz-aghajani/gallery/01.jpg",
       "address_line": "هروی ،نبش هروی سنتر ساختمان نگین هروی طبقه 4 واحد401",
       "province_code": "TH",
       "city_code": "tehran",
@@ -1593,6 +1833,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 5.0,
+      "rated_service_count": 1,
       "services": [
         {
           "name": "خدمات مو",
@@ -1602,7 +1844,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -1612,7 +1857,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -1622,7 +1870,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -1632,7 +1883,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -1642,7 +1896,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -1652,7 +1909,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/91425/"
@@ -1662,7 +1922,7 @@
       "slug": "salon-zibayinegin",
       "bio": "سالن زیبایی و عروس سرای نگین اسلامشهر با مدیریت خانم حامدی به آدرس بیست متری امام خمینی . بین کوچه 12 و 14",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/salon-zibayinegin/gallery/01.jpg",
       "address_line": "بیست متری امام خمینی . بین کوچه 12 و 14 عروس سرای نگین",
       "province_code": "TH",
       "city_code": "tehran",
@@ -1725,6 +1985,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 3.73,
+      "rated_service_count": 135,
       "services": [
         {
           "name": "خدمات مو",
@@ -1734,7 +1996,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -1744,7 +2009,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -1754,7 +2022,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -1764,7 +2035,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -1774,7 +2048,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -1784,7 +2061,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/salon-zibayinegin/"
@@ -1794,7 +2074,7 @@
       "slug": "78421-ghazale-nazjoo",
       "bio": "مرکز تخصصی فر دائم غزاله نازجو تهران به آدرس همت غرب،ستاری جنوب،انتهای مطهری،کوچه دوم شرقی،انتهای کوچه سمت چپ،پلاک78",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/78421-ghazale-nazjoo/gallery/01.jpg",
       "address_line": "فردوس شرق، خیابان علی حسینی",
       "province_code": "TH",
       "city_code": "tehran",
@@ -1817,6 +2097,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 1.0,
+      "rated_service_count": 1,
       "services": [
         {
           "name": "خدمات مو",
@@ -1826,7 +2108,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -1836,7 +2121,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -1846,7 +2134,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -1856,7 +2147,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -1866,7 +2160,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -1876,7 +2173,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/78421/"
@@ -1886,7 +2186,7 @@
       "slug": "91783-kameh",
       "bio": "سالن زیبایی کامه با بهترین وبروزترین متدهای دنیا کراتین تخصصی ارایش وشینیون کوپ های ژورنالی وناخنکاران حرفه ای  وپرسنلی حرفه ای و با سابقه ومجرب در خدمت عزیزان میباشد",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/91783-kameh/gallery/01.jpg",
       "address_line": "شریعتی تقاطع میرداماد بالاتر از بانک شهر ارایشگاه کامه",
       "province_code": "TH",
       "city_code": "tehran",
@@ -1913,6 +2213,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": null,
+      "rated_service_count": null,
       "services": [
         {
           "name": "خدمات مو",
@@ -1922,7 +2224,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -1932,7 +2237,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -1942,7 +2250,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -1952,7 +2263,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -1962,7 +2276,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -1972,7 +2289,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/91783/"
@@ -1982,7 +2302,7 @@
       "slug": "82343-luna",
       "bio": "سالن زیبایی لونا  تهران با مدیریت خانم قصری  به آدرس پاسداران",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/_shared/pinkibook_icon.png",
       "address_line": "پاسداران",
       "province_code": "TH",
       "city_code": "tehran",
@@ -2000,6 +2320,8 @@
       ],
       "gallery_items": [],
       "personnel": [],
+      "average_rating": 5.0,
+      "rated_service_count": 1,
       "services": [
         {
           "name": "خدمات مو",
@@ -2009,7 +2331,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -2019,7 +2344,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -2029,7 +2357,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -2039,7 +2370,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -2049,7 +2383,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -2059,7 +2396,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/82343/"
@@ -2069,7 +2409,7 @@
       "slug": "66726-avina",
       "bio": "سالن زیبایی آوینا تهران به آدرس سعادت آباد بالاتر از میدان کاج شعبانی 9پ24طبقه اول واحد، ‫میدان شهید طهرانی مقدم",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/_shared/pinkibook_icon.png",
       "address_line": "سعادت آباد بالاتر از میدان کاج شعبانی 9پ24طبقه اول واحد، ‫میدان شهید طهرانی مقدم",
       "province_code": "TH",
       "city_code": "tehran",
@@ -2091,6 +2431,8 @@
       ],
       "gallery_items": [],
       "personnel": [],
+      "average_rating": null,
+      "rated_service_count": null,
       "services": [
         {
           "name": "خدمات مو",
@@ -2100,7 +2442,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -2110,7 +2455,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -2120,7 +2468,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -2130,7 +2481,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -2140,7 +2494,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -2150,7 +2507,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/66726/"
@@ -2160,7 +2520,7 @@
       "slug": "80390-sahar-amiri",
       "bio": "شنبه و دوشنبه های طلایی (20 درصد تخفیف در خدمات کراتین و مش و لایت )کلیه خدمات زیبایی را با بهترین کیفیت و ارزانترین قیمت همراه با آموزش از سالن ما بخواهیدکراتین تخصصی با مواد نانو بی بو بدون گاز دارای تائیدیه وزارت داروترمیم و کاشت ناخن تضمینی بدون آسیب به ناخن های شما عزیزانمرنگو لایت تخصصی با بهترین و با کیفت ترین مواد بدون امونیاک و ماندگاری بالاکوپ های تخصصی انواع مدل های ژرنالی و پیکسی انواع مدل های پر فارا کلوش آناناسی باب ویج انواع باب ها و‌‌‌…انواع بافت های افرو کف سر ابشاری تلی فرانسوی چهل گیس تیغ ماهی حصیری حبابی …انواع شینیون های ژرنالی خطی شینیون بافت حرارتی باز و بسته کرلی …اکستنشن مژه والیوم و کلاسیک گربه ای سنجابی به صورت تخصصی و حرفه ای موقت و دائم …بند و ابرو به صورت تخصصی بدون درد …میکاپ تخصصی با بهترین برند انواع مدل های روز فانتزی خطی اسموکی شاین خلیجی …با محیطی بسیار دنج و ارام همراه با کافی شاپبا ما روزی دلچسب و خدمات رضایت بخشی را تجربه کنید.",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/80390-sahar-amiri/gallery/01.jpg",
       "address_line": "بعد از زیرگذر گیشا جلال آل احمر جنب داروخانه شبانه روزی پلاک 97 طبقه اول واحد3",
       "province_code": "TH",
       "city_code": "tehran",
@@ -2183,6 +2543,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.5,
+      "rated_service_count": 1,
       "services": [
         {
           "name": "خدمات مو",
@@ -2192,7 +2554,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -2202,7 +2567,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -2212,7 +2580,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -2222,7 +2593,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -2232,7 +2606,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -2242,7 +2619,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/80390/"
@@ -2252,7 +2632,7 @@
       "slug": "74424-lavisa",
       "bio": "سالن زیبایی لاویسا ارائه کلیه خدمات زیبایی و آرایشیسالن زیبایی لاویسا با مدیریت خانم آرزو دولتی یکی از بهترین و لوکس ترین سالن‌های زیبایی تهران واقع در شمیران سنتر میباشد.این مجموعه دارای بخش های مختلف خدمات رنگ مو(لایت،بالیاژ،سامبره،امبره،بی‌بی لایت و .....)،احیا و درمان مو،کراتین،اکستنشن مو،خدمات ناخن( کاشت،ترمیم،ژلیش و تمامی دیزاین های روز)و پدیکور،مانیکور حرفه ای و همچنین تمامی خدمات پوستی ( ابرسانی پوست،پاکسازی و اتوی پوست) اصلاح و قرینه سازی ابرو و تخصصی ترین فیبروز و میکروبلیدینگ ابرو.به روزترین شینیون های تخصصی و دیزاین مو و کوپ های روز دنیا و موخوره گیری حرفه ای و همچنین تمامی خدمات تخصصی عروس میباشد.رنگ:تمام رنگ ها و پودر و متریال استفاده شده در سالن لاویسا از برندهای معتبر و اورجینال هست و با خیال راحت کار رنگ و انواع لایتتون رو میتونید انجام بدید.صافی و احیا:با مشاوره تخصصی و با مواد اورجینال از برندهای مطرح حال موهاتون خوب کنید و با کراتین صافی ما موهاتو ابریشمی کنید.اکستنشن مو:موهای طبیعی در قدهای مختلف با راحت ترین نصب لیزری و کراتین.ناخن:دیزاین های به روز،کاشت انواع ژل و لمینیت و کاشت پودرفیشال:پاکسازی پوست با دستگاه های تخصصیآرایش دائم:انجام فیبروز و میکروبلیدینگ  توسط متخصص وطراحی مناسب با چهره شماآرایش عروس:با مواد برند و اورجینال به سبک اروپایی.در ضمن:مدیریت لاویسا برای راحتی رفت و آمد شما سرویس رایگان رفت و برگشت در داخل تهران در نظر گرفته اند که هنگام تماس جهت رزرو میتونید درخواست سرویس رو بدید و نیازی به رانندگی در ترافیک تهران نداشته باشید. ضمنا اینترنت رایگان و پذیرایی سرد و گرم در مجموعه جهت رفاه حال شما در نظر گرفته شده است.ضمنا مدیریت این سالن با توجه به تجربه چندین ساله در زمینه امور پاکسازی پوست و مو، به شما مستریان عزیز در سالن مشاوره رایگان خواهند دادلاویسا، حال خوب بانوی ایرانیشماره ثابت شبانه روزی 02125917650شماره واتساپ 09356050605.ادرس سایت lavisabeauty.com.",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/74424-lavisa/gallery/01.jpg",
       "address_line": "تهران اتوبان ارتش مجتمع شمیران سنتر (سرچ داخل گوگل یا waze)",
       "province_code": "TH",
       "city_code": "tehran",
@@ -2279,7 +2659,23 @@
         }
       ],
       "personnel": [],
-      "services": [],
+      "average_rating": 5.0,
+      "rated_service_count": 4,
+      "services": [
+        {
+          "name": "خدمات عمومی",
+          "slug": "خدمات-عمومی",
+          "description": "",
+          "price": null,
+          "duration_minutes": null,
+          "category": "خدمات عمومی",
+          "image": "/_shared/pinkibook_icon.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
+        }
+      ],
       "source_profile_url": "https://www.bia2aroosi.com/74424/"
     },
     {
@@ -2287,7 +2683,7 @@
       "slug": "salon_sama",
       "bio": "سالن زیبایی سما تهران آماده ارائه بهترین خدمات زیبایی به شما عزیزان است. شما می توانید قیمت پکیج ها عروس و سایر خدمات و اطلاعات آرایشگاه سما گیشا در سایت بیاتو عروسی ببنید. بیاتو عروسی برای رزرو نوبت سالن زیبایی سما تخفیف های ویژه ای در نظر گرفته است.",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/salon_sama/gallery/01.jpg",
       "address_line": "گیشا، بالاتر از خیابان بیستم، جنب بانک پارسیان، پلاک 169، طبقه اول",
       "province_code": "TH",
       "city_code": "tehran",
@@ -2318,6 +2714,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.27,
+      "rated_service_count": 9,
       "services": [
         {
           "name": "خدمات مو",
@@ -2327,7 +2725,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -2337,7 +2738,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -2347,7 +2751,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -2357,7 +2764,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -2367,7 +2777,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -2377,7 +2790,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/salon_sama/"
@@ -2387,7 +2803,7 @@
       "slug": "salon-pick-karaj",
       "bio": "⭐️⭐️⭐️⭐️⭐️ در بزرگترین و مجللترین عمارت عروس سرا و سالن زیبایی کرج خدمات ذیل با استفاده از جدیدترین متدها و تکنیکهای روز خدمت شما عزیزان ارائه می گردد :⚜️1️⃣  پکیج TOP VIP عروس در محیطی مجزا ویژه و مدرن2️⃣  خدمات تخصصی گریم و شینیون مطابق با جدیدترین متدهای روز دنیا✨      اینستاگرام سالن زیبایی پیک  :  pick.beauty        ✨✨      اینستاگرام پیج عروس   :  Maryamrasoulimakeup       ✨✨          سایت :  https://maryamrasoulipick.com             ✨✨ اپلیکیشن بله :  http://ble.ir/maryamrasoulimakeup     ✨✨                            http://ble.ir/pickbeauty                        ✨✨                        روبیکا : rubika.ir/pickbeauty                     ✨✨                 rubika.ir/maryamrasoulimakeupp               ✨✨  در اینستاگرام ما از جزئیات خدمات و تخفیفهای ویژه سالنهای پیک با خبر شوید   ✨☎️   تلفن  :  09395643588 - - 09125643588 - 02634019286✉️   آدرس سالن پیک : گوهردشت٬خیابان سوم شرقی♠️ مرکز خدمات ویژه برای  ارائه :1️⃣  خدمات تخصصی رنگ ، لایت ، آمبره ، سامبره و دیگر متدهای جدید دوره ویژه ( Mounir )2️⃣  خدمات تخصصی ترمیم ، احیا ء مو و سالم سازی موهای آسیب دیده و درمان مو3️⃣  خدمات تخصصی کاشت و گریم ناخن و طراحی ژلیش به صورت حرفه ای .4️⃣  کاشت دائم و موقت مژه ، لیفت و لمینت مژه و ابرو (بدون چسب ) و بدون هیچگونه آسیب به مژه و ابرو .5️⃣  خدمات تخصصی ابرو6️⃣  انواع بافت ،اکستنشن مو و نصب لمه و بافتهای تزئینی .✨   اینستاگرام سالن زیبایی پیک  :  pick.beauty@   ✨✨      اینستاگرام پیج عروس   :  Maryamrasoulimakeup       ✨✨          سایت :  https://maryamrasoulipick.com        ✨✨✨✨ همچنین :* تراپی مو با‌ استفاده از جدیدترین دستگاه های مایکرومیست و کلامازون .( دستگاه های مایکرومیست جهت تراپی و درمان موهای آسیب دیده مورد استفاده قرار می گیرند. )‌* از جمله قابلیت های این دستگاه ها می توان به فوتوتراپی ، یونودرمی ، اوزون تراپی ، اکسیژن رسانی و گرمایش مولکولی اشاره کرد.به زبانی ساده تر این دستگاه ها برای :🔴 درمان ریزش مو🔴 کراتین مو🔴  Oil treatment🔴  آبرسانی موهای خیلی خشک و خرد🔴 بوتاکس مو🔴 پلکس تراپی مو🔴 پروتئین درمانی مو🔴 کلاژن درمانی موو تراپی های دیگر،..... کاربرد داردتمامی کارهای فوق با مواد امریکایی و با کیفیتی عالی انجام می شود .📣  در سالن زیبایی پیک آموزشهای فوق تخصصی بطور خصوصی برای آیتمهای ذیل ارائه می گردد:1️⃣   لیفت ⚜️ فرکردن ⚜️ لمینت (‌ریمل دائم ) ⚜️ رنگ و کراتینه و بوتاکس و ریلکسی مژه و ابرو ⚜️ لیفت ابرو به دو روش با چسب و بدون چسب  و احیای مژه و ابروهای سوخته و آسیب دیده ⚜️ remove و لیفت مژه و ابرو2️⃣   آموزش فوق تخصصی اکستنشن  ⚜️ مژه ریمل خورده و مخملی ⚜️ مژه کلاسیک ⚜️ مژه والیوم ⚜️ مژه hybrid ⚜️ مژه گیاهی ⚜️ مژه hidden  ⚜️ ریموو مژه ⚜️  ترمیم مژه ⚜️  3 مدل فن سازی3️⃣  آموزش میکاپ و گریم بر پایه جدیدترین  متدهای روز بطور خصوصی در سالنی مجهز  و مخصوص",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/salon-pick-karaj/gallery/01.jpg",
       "address_line": "گوهردشت خیابان سوم شرقی",
       "province_code": "AL",
       "city_code": "karaj",
@@ -2570,6 +2986,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.92,
+      "rated_service_count": 1561,
       "services": [
         {
           "name": "خدمات مو",
@@ -2579,7 +2997,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -2589,7 +3010,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -2599,7 +3023,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -2609,7 +3036,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -2619,7 +3049,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -2629,7 +3062,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/salon-pick/"
@@ -2639,7 +3075,7 @@
       "slug": "94115-roz-ajoudanzadeh",
       "bio": "✅ میکاپ آرتیست، مدرس و گریمور حرفه ای و استایلیست فوق تخصصی عروس🔰بازدید عروس مارو از دست نده🔰(بالاترین ضریب رضایت عروس و مشتری)💡متخصص در لایت ترین سبک میکاپ (اصطلاحا اروپایی) تا سبک های روسی، عروسکی، عربی، نود و اسموکی، میکاپ خیس، فشن و اسپرت تا ژورنالی  و ….✅انجام خدمات عروس در لوکیشن و عمارت و محل عروس داماد ( مزایا؛ تفاوت عکس و فیلم های شماو ثبت مراحل آماده سازی عروس در هر جایی که عروس داماد بخواد، چه عمارت چه منزل و لوکیشن شما)✅ مدرس برتر میکاپ و گریم (بازدهی 100٪)(هنرجوها بعد دوره ی آموزشی خصوصی و تخصصی ، و بعد از دوره دستیاری، عضو تیم میکاپ مجموعه میشن.💡برتری خانم آجودان زاده👇⚜️ شخصی سازی میکاپ برای هر نوع چهره ⚜️✔️ شناسایی و تشخیص انواع فرم صورت و مو✔️ زیباسازی چهره؛ بر اساس جام صورت و مهندسیه چهره✔️ بیش از 15 سال تجربه ی میکاپ و شینیون و استایل  عروس✔️ مشاوره ی تخصصی استایل و میکاپ  حرفه ای و کاملا خصوصی عروسها و مشتریها✔️تیم حرفه ای میکاپ و شینیون برای پکیج های اکونومی  (اقتصادی)✔️انجام خدمات کاملا حرفه ای عروس بر اساس بودجه ی شما✔️خدمات وی آی پی و سی آی پی عروس یا همراه با خود بانو رُز✔️ انجام خدمات تخصصی زیبایی در سالن لوکس✔️انجام خدمات در لوکیشن (محل ) و یا عمارت عکاسی، با ابزار و وسایل حرفه ای (آینه، میز و صندلی سیار و حرفه ای)✔️ استفاده از برندهای برتر دنیای میکاپ💡خدمات CIPآبرسانی تخصصی دور چشم وصورتزیر سازی حرفه ای میکاپاصلاح و ابروصندلی ماساژ (به همراه پاکسازی، ناخن، ‌پدیکور)میکاپ بروزشینیون های اروپایینصب تاج و توراجاره ی رایگان تاج🔎خدمات تراپی پوست و  مو، رنگ ‌ولایت، ناخن ، پدیکور، کوتاهی ، مژه و ….با متخصصین برتر در سالن",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/94115-roz-ajoudanzadeh/gallery/01.jpg",
       "address_line": "عظیمیه ندای شمالی جنب بوستان 5 (سالن زیبایی رژ رز)",
       "province_code": "AL",
       "city_code": "karaj",
@@ -2758,7 +3194,23 @@
         }
       ],
       "personnel": [],
-      "services": [],
+      "average_rating": 4.27,
+      "rated_service_count": 3,
+      "services": [
+        {
+          "name": "خدمات عمومی",
+          "slug": "خدمات-عمومی",
+          "description": "",
+          "price": null,
+          "duration_minutes": null,
+          "category": "خدمات عمومی",
+          "image": "/_shared/pinkibook_icon.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
+        }
+      ],
       "source_profile_url": "https://www.bia2aroosi.com/94115/"
     },
     {
@@ -2766,7 +3218,7 @@
       "slug": "bahare_kalhor_beauty",
       "bio": "عروس سرا و سالن زیبایی بهاره با بیش از 15 سال سابقه درخشان  و دارای دوسالن مجزا vip عروس و سالن ویژه خدمات زیبایی در کرج میباشد.چون در این سایت قادر به گذاشتن عکس عروس ها نیستیم کلیه کارها در سالن و اینستاگرام قابل مشاهده است.آدرس اینستاگرام ما aroosbahare.دیدن کار عروس liveهمه روزه و مشاوره تخصصی عروس با ،میکاپ کار و شینیون کار و رنگ کار یک ماه مانده به مراسم،آینه ممنوع نبودن حین کار و به کار بردن لاکچری ترین برندهای دنیا که سبب فیکس بودن تضمینی کار شده، تلفیق سلیقه عروس خانوم های عزیز و تخصص پرسنل از مزایای بسیار مهم که منجر به خاص و بی نظیربودن  عروسها  و رضایت صد درصدی مشتریان و عروس خانوم های عزیزمون میشود، میباشد.با مراجعه به اینستاگرام aroosbahare  تعداد قابل توجهی فیلم از قبل و بعد عروس خانوم ها بدون روتوش،قابل مشاهده میباشد.1️⃣ خدمات تخصصی رنگ و لایت ، آمبره ، سامبره ،بالیاژ و دیگر متد های جدید و بروز2️⃣ خدمات تخصصی کاشت  ناخن و طراحی ژلیش به صورت حرفه ای .3️⃣ خدمات تخصصی ترمیم ، احیا ء مو و ارائه خدمات سلامت و زیبایی مو4️⃣  لیفت و لمینت مژه و ابرو ،کاشت و اکستنشن دائم و موقت مژه5️⃣ خدمات تخصصی ابرو به روش های میکرو پیگمنتیشن و میکرو بلیدینگ6️⃣ انواع بافت های ژورنالی💢همچنین آکادمی تخصصی آموزشی بهاره با بیش از 30 سال سابقه در استان البرز قادر به آموزش کلیه رشته های مراقبت و زیبایی بهمراه ارائه مدرک معتبر فنی و حرفه ای میباشد.◾آدرس سالن زیبایی عروس بهاره کلهر:آزادگان،بلوار امام رضا،بین اردلان 5 و4 ساختمان سیمرغ،ط 4 واحد 403📞 تلفن: 32555269📞 تلفن: 32526467📞 تلفن مدیریت: 09122146508",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/bahare_kalhor_beauty/gallery/01.jpg",
       "address_line": "آزادگان،بلوار امام رضا،بین اردلان 5 و4 ساختمان سیمرغ،ط 4 واحد 403",
       "province_code": "AL",
       "city_code": "karaj",
@@ -2877,6 +3329,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 3.52,
+      "rated_service_count": 80,
       "services": [
         {
           "name": "خدمات مو",
@@ -2886,7 +3340,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -2896,7 +3353,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -2906,7 +3366,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -2916,7 +3379,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -2926,7 +3392,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -2936,7 +3405,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/bahare_kalhor_beauty/"
@@ -2946,7 +3418,7 @@
       "slug": "ghasr-aroos-karaj",
       "bio": "عروس سرای قصر عروس، با مدیریت مدرس بین المللی میکاپ، خانم حمیده باقرلو و با استفاده از بهترین متریال و  برندهای آرایشی و زیبایی ،آماده ارائه خدمات به شما عزیزان است.سالن زیبایی قصر عروس، فضایی آرام و زیبا و با بهره گیری از پرسنل متخصص و حرفه‌ ای در زمینه های:♦️تخصصی عروس♦️میکاپ و شنیون♦️خدمات تخصصی ناخن (انواع کاشت-مانیکور-پدیکور-طراحی ناخن و ......)♦️خدمات تخصصی ابرو و اصلاح صورت به روش اصولی و بهداشتی♦️خدمات تخصصی مو(کوتاهی مو،رنگ و هایلایت )(احیا مو،کراتین تراپی،ریباندینگ).آدرس:شعبه ی عروس: جهانشهر، بلوار مولانا،از سمت پل روحانی ، نرسیده به کسری شمالی ، ساختمانیاسین، طبقه 2خدمات:34340008-3434000909382995073مشاوره عروس و آموزش:09352562644آدرس پیج اصلی سالن:Hamideh _bagherlooآدرس پیج های خدمات:Ghasrearoosbeauty_vipلینک رزرو آنلاینhttp://ghasrearoos.vaghteghabli.com",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/ghasr-aroos-karaj/gallery/01.jpg",
       "address_line": "شعبه ی عروس: جهانشهر، بلوار مولانا،از سمت پل روحانی ، نرسیده به کسری شمالی ، ساختمان  یاسین، طبقه 2",
       "province_code": "AL",
       "city_code": "karaj",
@@ -3037,6 +3509,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 3.79,
+      "rated_service_count": 53,
       "services": [
         {
           "name": "خدمات مو",
@@ -3046,7 +3520,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -3056,7 +3533,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -3066,7 +3546,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -3076,7 +3559,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -3086,7 +3572,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -3096,7 +3585,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/ghasr-aroos/"
@@ -3106,7 +3598,7 @@
       "slug": "93303-sima-rezazadeh",
       "bio": "⭕پیج اینستاگراممون simarezazade_com رو از دست ندین؛ اونجا جدیدترین نمونه کارها و تخفیف‌های باحال رو براتون آماده کردیم.سالن زیبایی سیما رضازاده با بیش از 20 سال تجربه بهترین گزینه‌ برای بانوان خاص پسند.شماره تماس ما: 09129610889توی سالن ما خدمات تخصصی مثل:✔️خدمات مو: رنگ مو، هایلایت، مش، آمبره، سامبره، بالیاژ، کراتین، احیا مو، پروتئین مو، خاویار مو، بوتاکس مو و...✔️انواع تاتو: شیدینگ لب، فیبروز ابرو و ...✔️میکاپ و شینیون: روزانه یا مجالس خاص✔️خدمات ناخن: کاشت، لاک ژل، ترمیم و ...✔️خدمات مژه و ابرو و✔️براشینگ و اصلاح و کوتاهی مو✔️آرایش عروس برای روز خاص زندگی‌تونبا کیفیت عالی ارائه می‌شه.پس دیگه منتظر چی هستین؟ حتماً پیجمون رو فالو کنید تا هم از آخرین کارها باخبر بشید و هم از تخفیف‌های ویژه بهره ببرید.اینستاگرام سالن زیبایی سیما رضازاده : simarezazade_comوبسایت سالن زیبایی سیما رضازاده : https://simarezazade.comتماس سالن زیبایی سیما رضازاده : 09129610889",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/93303-sima-rezazadeh/gallery/01.jpg",
       "address_line": "کرج",
       "province_code": "AL",
       "city_code": "karaj",
@@ -3185,6 +3677,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 5.0,
+      "rated_service_count": 2,
       "services": [
         {
           "name": "خدمات مو",
@@ -3194,7 +3688,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -3204,7 +3701,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -3214,7 +3714,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -3224,7 +3727,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -3234,7 +3740,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -3244,7 +3753,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/93303/"
@@ -3254,7 +3766,7 @@
       "slug": "salon-sangtarash-karaj",
       "bio": "عروس سرای مرجان سنگتراشبا مدیریت مرجان سنگتراشها،در منطقه گوهردشت، با کادری مجرب در تمامی لاین ها،فعالیت دارد.پکیج ویژه عروس سالن زیبایی مرجان سنگتراش:_میکاپ تخصصی،همراه با کانتورینگ صورت_کاور پوست با بهترین و به روز ترین متریال_نصب مژه های تری دی ،با توجه به حالت چشم_ارائه به روزترین شینیون ها و مدل مو هاتوسط شینیون کارتخصصی عروس_نصب تاج ،یا اکسسوری،مناسب با لباس و فرم صورت عروس_رنگ و یا لایت مو در صورت نیاز که قبل از اجرا مشاوره کامل داده میشه_ترمیم ناخن دست ،ژلیش پا و طراحی_فون بدن ، شاین در صورت نیاز",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/salon-sangtarash-karaj/gallery/01.jpg",
       "address_line": "گوهردشت ،دوم غربی،پ 17،س ساویز،ط دوم ، واحد 8",
       "province_code": "AL",
       "city_code": "karaj",
@@ -3377,6 +3889,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.31,
+      "rated_service_count": 79,
       "services": [
         {
           "name": "خدمات مو",
@@ -3386,7 +3900,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -3396,7 +3913,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -3406,7 +3926,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -3416,7 +3939,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -3426,7 +3952,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -3436,7 +3965,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/salon-sangtarash/"
@@ -3446,7 +3978,7 @@
       "slug": "donya_makvandi-karaj",
       "bio": "گریم و میکاپ تخصصی عروس با تکنیک‌های به روز و حرفه‌ای",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/donya_makvandi-karaj/gallery/01.jpg",
       "address_line": "گوهردشت ، بلوار مطهری  به سمت فلکه اول ، نبش کوچه سوم ، ساختمان اکسین ، طبقه 4 ، واحد 15",
       "province_code": "AL",
       "city_code": "karaj",
@@ -3481,7 +4013,23 @@
         }
       ],
       "personnel": [],
-      "services": [],
+      "average_rating": null,
+      "rated_service_count": null,
+      "services": [
+        {
+          "name": "خدمات عمومی",
+          "slug": "خدمات-عمومی",
+          "description": "",
+          "price": null,
+          "duration_minutes": null,
+          "category": "خدمات عمومی",
+          "image": "/_shared/pinkibook_icon.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
+        }
+      ],
       "source_profile_url": "https://www.bia2aroosi.com/donya_makvandi/"
     },
     {
@@ -3489,7 +4037,7 @@
       "slug": "91519-hanieh-karaj",
       "bio": "❣️ بهترین سالن زیبایی در منطقه مهرویلا ، درختی ، گلشهر کرج👰🏻‍♀️شنیون و میکاپ گریم سینمایی عروستکنیک پوست مخملی ، مژه گذاری تار به تار به روش 3dلیفت و جوانسازی پوست ، شنیون های مدرن و کلاسیک با ماندگاری بالاتضمین رضایت صد در صدی عروس خانوم ها💅 مانیکور و پدیکور تخصصیارائه کلیه خدمات ناخن سیستم ژل و‌پودرطراحی تخصصی ناخن ، بالای 600 رنگ لاکژل ، کفسابی ریلکسی و درمانی ، مجهز به دستگاه استریل پزشکی ، پک شخصی ناخنرضایت بالای مراجعه کنندگان💄خدمات آرایش نیمه دائم(طراحی خطوط بسیار ظریف و کوتاه به صورت کاملا مویی و‌مطابق با رویش موهای ابرو از بین بردن عیوب ابرو و قرینه سازی.ارائه انواع خدمات و تکنیک ها با دستگاه میکروپیگمنتیشن و قلم میکروبلیدینگ)بدون پخش رنگاجرای تمام تکنیک های:فیبروز ،فشن بروز ،مجیک بروز ،بلد بروز ،میکروشیدینگ،نچرال بروز ،کرکی مویی ،لیفت بروزتکنیک های شیدلب:کانتور ،شیدنچرال ،فول شیدینگ ،تینت لب ،ساکورالیپس و رابی لیپسبن مژه و خط چشمتمامی متریال یک بار مصرف می‌باشد و در حضور خودتون باز میشه❤️خدمات مراقبت پوست و فیشال تخصصیارائه جدیدترین تکنیک های پوستی شامل کربوکسی تراپی ، اسید تراپی ، آلگاپیل ، آبرسانی و فیشال VIP ، پکیج فشیال مخصوص عروس✂️لاین کوتاهی و هیرکات :- جدید ترین مدلهای هیرکات مدرن و ژورنالی با متد جدید بدون رد قیچی و ایجاد تکسچرینگ و استایل دادن بعد کوتاهی- کوتاهی با ابزارهای مختلف:قیچی، قیچی پیتاژ ،موزر،کلیپر و تیغ- ازبین بردن موخوره به صورت کامل با متد (میکرو کات بدون کوتاهی قد)💌خدمات صافی و احیای مو:ضخیم سازی موهای تار نازکابریشم تراپینانو خاویار تراپیصافی صددرصد موهای فر برزیلیاحیای موی آسیب دیده با دکلرهپروتئین تراپی سرد و گرمبوتاکس تراپیکرابوتاکس تراپیکراتین فستکراتین تراپی vipبا استفاده از مواد برزیلی و ایتالیایی در حضور مشتری👁️ اکستنشن مژهبدون حساسیت ، انواع افکت های روز دنیاماندگاری و دوام بالا ، لیفت و لمینت و بوتاکس مژه و ابروبا متریال مای لمینیشن👩🏼رنگ و لایت تخصصیتضمینی بدون آسیب مو ، آمبره ، بالیاژ ، رنگ و لایتمتریال بدون آمونیاک✨فر دائم موبا مواد اورجینال ، بدون آسیب⭐️اصلاح صورت و وکس☘️انواع بافت مو و اکستنشن و استایل مو🎀ماساژ درمانی و ریلکسی",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/91519-hanieh-karaj/gallery/01.jpg",
       "address_line": "درختی، مهرویلا، بعد از سه راه تهران، رو به روی شیرینی نیما، ساختمان پرنیان، طبقه 5، واحد 12",
       "province_code": "AL",
       "city_code": "karaj",
@@ -3564,6 +4112,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.32,
+      "rated_service_count": 11,
       "services": [
         {
           "name": "خدمات مو",
@@ -3573,7 +4123,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -3583,7 +4136,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -3593,7 +4149,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -3603,7 +4162,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -3613,7 +4175,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -3623,7 +4188,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/91519/"
@@ -3633,7 +4201,7 @@
       "slug": "berelianbeauty-karaj",
       "bio": "سالن زیبایی برلیان کرج به آدرس",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/berelianbeauty-karaj/gallery/01.jpg",
       "address_line": "چهل و پنج متری‌گلشهر-خیابان درختی-نرسیده به سه‌راه تهران-جنب شیرینی نیما-ساختمان اروندپلاک297طبقه2",
       "province_code": "AL",
       "city_code": "karaj",
@@ -3712,6 +4280,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 5.0,
+      "rated_service_count": 10,
       "services": [
         {
           "name": "خدمات مو",
@@ -3721,7 +4291,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -3731,7 +4304,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -3741,7 +4317,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -3751,7 +4330,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -3761,7 +4343,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -3771,7 +4356,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/berelianbeauty/"
@@ -3781,7 +4369,7 @@
       "slug": "87523-mandana-karaj",
       "bio": ".",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/87523-mandana-karaj/gallery/01.jpg",
       "address_line": "گوهردشت فلکه اول جنب لوازم ورزشی پرسپولیس ساختمان الماس طبقه اول واحد3و4",
       "province_code": "AL",
       "city_code": "karaj",
@@ -3860,6 +4448,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 5.0,
+      "rated_service_count": 1,
       "services": [
         {
           "name": "خدمات مو",
@@ -3869,7 +4459,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -3879,7 +4472,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -3889,7 +4485,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -3899,7 +4498,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -3909,7 +4511,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -3919,7 +4524,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/87523/"
@@ -3929,7 +4537,7 @@
       "slug": "78174-andia-fallah",
       "bio": "میکاپ و گریم سینمایی عروس با مواد MAC و CLARINS* شینیون های مدرن و کلاسیک 2022 و انواع براشینگ با ماندگاری طولانی مدت* اکستنشن فوق حرفه ای با متد فرانسه و ایتالیا همراه با انواع موهای 100% طبیعی و دکلره و رنگ و نگهداری در طولانی مدت* کراتینه پیشرفته به وسیله دستگاه بخار آب و با مواد آمریکایی* وکس صورت ، طراحی و قرینه سازی و پرپشت کردن و حجیم کردن ابروها و از بین بردن فاصله های خالی ابرو توسط هاشور و پر کردن جای شکستگی ابرو* مرکز فوق تخصصی هیرکات های 2022 توسط قیچی با تیغه الماسه جهت جلوگیری از موخوره* از بین بردن موخوره ها به صورت کامل با سیستم Microcut بدون کوتاهی قد مو و انواع ماساژ با دستگاه* آبرسانی مو با روغن های کاملا طبیعی و ویتامینه مو به وسیله دستگاه بخار و رطوبت رسان* خدمات مژه بدون حساسیت و آسیب رساندن به ریشه مژه. پاکسازی و مراقبت پوست و کلیه خدمات پوستی پلینگ ، جوان سازی ، شفاف سازی* ارائه کلیه خدمات ناخن به روش ژل ، کاورژل ، میکس ، طراحی در آب ، فویل ، طلاکوب در کوتاهترین زمان با بالاترین کیفیت و لیفتینگ دست و آرنج با متد ارمنستان* مانیکور و پدیکور طبی توسط پودر کراتین و کلسیم برای جلوگیری از نازک شدن صدف ناخن و استحکام رشد سریع ناخن و از بین بردن خشکی و ترک ریشه و کوتیکول اطراف ناخن* اجرای جدیدترین شیوه های رنگ و لایت توسط مواد طبیعی و استاندارد با در نظر گرفتن بافت ساقه مو و موهای رنگ شده حتی قرمز شرابی ، مشکی و روشن کردن مو بدون دکلره همراه با روغن خاویار.آدرس اینستاگرام : andiyafallah.ir@آدرس سایت : www.andiyafallah.com",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/78174-andia-fallah/gallery/01.jpg",
       "address_line": "کرج مهرشهر چهارباندی خ212 پلاک653/2 (خونه ویلایی )",
       "province_code": "AL",
       "city_code": "karaj",
@@ -4008,6 +4616,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.36,
+      "rated_service_count": 50,
       "services": [
         {
           "name": "خدمات مو",
@@ -4017,7 +4627,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -4027,7 +4640,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -4037,7 +4653,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -4047,7 +4666,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -4057,7 +4679,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -4067,7 +4692,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/78174/"
@@ -4077,7 +4705,7 @@
       "slug": "81776-hestia-karaj",
       "bio": "سالن زیبایی هستیا کرج با مدیریت خانم سمانه ثمودی به آدرس کرج - محمدشهر-بعد از مسجد جامع - اولین کوچه -بالای پرده شهرزاد",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/_shared/pinkibook_icon.png",
       "address_line": "کرج - محمدشهر-بعد از مسجد جامع - اولین کوچه -بالای پرده شهرزاد",
       "province_code": "AL",
       "city_code": "karaj",
@@ -4099,6 +4727,8 @@
       ],
       "gallery_items": [],
       "personnel": [],
+      "average_rating": 3.1,
+      "rated_service_count": 6,
       "services": [
         {
           "name": "خدمات مو",
@@ -4108,7 +4738,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -4118,7 +4751,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -4128,7 +4764,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -4138,7 +4777,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -4148,7 +4790,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -4158,7 +4803,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/81776/"
@@ -4168,7 +4816,7 @@
       "slug": "elistar_beauty-karaj",
       "bio": "عروس سرای ال ایستر با کادری مجرب و متدها و تکنیک های به روز دنیا بالاترین سطح کیفیت و خدمات را به مشتریان عزیز خود ارائه می دهد .خدمات تخصصی ما شامل:☆ خدمات VIP عروس☆خدمات تخصصی گریم و شنیون مطابق با جدیدترین متدهای روز☆خدمات تخصصی رنگ، لایت، امبره، سامبره و دیگر متدهای جدید☆خدمات تخصصی ترمیم، احیاء مو و سالم سازی موهای آسیب دیده و درمان مو☆خدمات تخصصی کاشت و گریم ناخن و طراحی ژلیش به صورت حرفه ای⭐اینستاگرام عروس سرای ال ایستر: ⭐👰arossaraelistar 👰✅در صفحه اینستا گرام ما از جزئیات خدمات و تخفیف های ویژه با خبر شوید.📱تلفن مدیریت:      _09357005250 09192262234_09052011365⭐ادرس:فلکه اول گوهردشت  سوم شرقی مجتمع بزرگ لیدوما طبقه 3واحد 11عروس سرای ال ایستر⭐✅در مجموعه ما آموزشهای فوق تخصصی میکاپ ،گریم، شنیون،رنگ به طور خصوصی ارائه می‌گردد",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/elistar_beauty-karaj/gallery/01.jpg",
       "address_line": "فلکه اول گوهر دشت  سوم شرقی مجتمع بزرگ لیدوما طبقه 3واحد 11  &#128112;عروس سرای ال ایستر&#128112;",
       "province_code": "AL",
       "city_code": "karaj",
@@ -4275,6 +4923,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.38,
+      "rated_service_count": 18,
       "services": [
         {
           "name": "خدمات مو",
@@ -4284,7 +4934,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -4294,7 +4947,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -4304,7 +4960,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -4314,7 +4973,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -4324,7 +4986,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -4334,7 +4999,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/elistar_beauty/"
@@ -4344,7 +5012,7 @@
       "slug": "53174-nasim-zibaei",
       "bio": "سالن زیبایی نسیم زیبایی کرج با مدیریت سرکار خانم گل نشان به آدرس گوهردشت فلکه اول ابتدای خیابان مطهری نبش خیابان 4 شرقی مجتمع اطلس طبقه 5 واحد 15 و 16",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/53174-nasim-zibaei/gallery/01.jpg",
       "address_line": "گوهردشت فلکه اول ابتدای خیابان مطهری نبش خیابان 4 شرقی مجتمع اطلس طبقه 5 واحد 15 و 16",
       "province_code": "AL",
       "city_code": "karaj",
@@ -4379,6 +5047,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.24,
+      "rated_service_count": 16,
       "services": [
         {
           "name": "خدمات مو",
@@ -4388,7 +5058,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -4398,7 +5071,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -4408,7 +5084,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -4418,7 +5097,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -4428,7 +5110,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -4438,7 +5123,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/53174/"
@@ -4448,7 +5136,7 @@
       "slug": "91045-niloofar-atayi",
       "bio": "سالن زیبایی نیلوفر عطایی بابیش ازیک دهه سابقه فعالیت حرفه ای درحوزه ی بیوتی،جزو بهترین و حرفه ای ترین سالن زیبایی های مهرشهر محسوب شده وهمیشه رتبه اول در کیفیت خدمات و رفتار مدیریت و پرسنل در مهرشهر را به خود اختصاص داده است.همچنین این مجموعه به بهترین مجموعه های ارایش دائم و فیبروزدرکرج تبدیل شده است و همچنین خدمات ناخن و مژه ی بسیار حرفه ای با رضایت مندی بالای مشتری ارائه داده است.بنابراین اگر به دنبال سالنی مطمئن ازلحاظ کیفیت و برخورد مناسب پرسنل و مدیریت و همچنین قیمت های مقرون به صرفه میگردید ،درنگ نکنید و با شماره‌ی درج شده تماس حاصل فرمایید تا به صورت رایگان بهترین مشاوره ها در اختیارتان قرار بگیرد: 09926556967",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/91045-niloofar-atayi/gallery/01.jpg",
       "address_line": "مهرشهر، بلوار ارم، بعد میلاد 4، ساختمان خلیج فارس، بلوک B، طبقه 2،  واحد 208",
       "province_code": "AL",
       "city_code": "karaj",
@@ -4471,6 +5159,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 5.0,
+      "rated_service_count": 7,
       "services": [
         {
           "name": "خدمات مو",
@@ -4480,7 +5170,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -4490,7 +5183,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -4500,7 +5196,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -4510,7 +5209,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -4520,7 +5222,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -4530,7 +5235,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/91045/"
@@ -4540,7 +5248,7 @@
       "slug": "74334-shahnaz-heydari",
       "bio": "سالن زیبایی شهناز حیدری",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/74334-shahnaz-heydari/gallery/01.jpg",
       "address_line": "گلشهر، مجتمع تجاری گلشهر، طبقه 4، واحد H3",
       "province_code": "AL",
       "city_code": "karaj",
@@ -4571,6 +5279,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.56,
+      "rated_service_count": 9,
       "services": [
         {
           "name": "خدمات مو",
@@ -4580,7 +5290,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -4590,7 +5303,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -4600,7 +5316,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -4610,7 +5329,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -4620,7 +5342,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -4630,7 +5355,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/74334/"
@@ -4640,7 +5368,7 @@
       "slug": "sarzamin-zibaee-karaj",
       "bio": "تنها سالن زیبایی در استان البرز که در یک مجموعه سلامت فعالیت دارد. این مجموعه شامل مرکز خدمات پوست، مو، لاغری و لیزر، باشگاه پزشکی ورزشی،  باشگاه کودک، مرکز اصلاح حرکات ورزشی و کافه سلامت می باشد.سالن تخصصی سرزمین زیبایی و آموزشگاه مراقبت زیبایی دیارا با فضایی مدرن و تجهیزات تخصصی و پرسنل مجرب آماده خدمات رسانی و آموزش کلیه خدمات زیبایی با ارائه مدرک رسمی از سازمان فنی و حرفه ای به شما عزیزان می باشد.مدیریت: آزاده نوری⭐️اسکراب و اسکالپ سر⭐️ تخصصی عروس و مدلینگ (امکان دیدن عکس های بدون ادیت و فیلتر با هماهنگی)⭐️مشاوره صفر تا صد استایل عروس ( طراحی چهره ، میکاپ و گریم ، طراحی مو ، طراحی و اجرای اکسسوری مو، طراحی لباس و تور های خاص عروس)⭐️میکاپ و شینیون تخصصی⭐️ ارائه خدمات تخصصی پاکسازی پوست، جوانسازی و فیشال⭐️خدمات تخصصی پدیکور و مانیکور با روش های به روز⭐️خدمات تخصصی ناخن⭐️خدمات تخصصی ابرو و اصلاح صورت با روش های کاملا به روز⭐️خدمات تخصصی مو ( کوتاهی مو، رنگ و لایت و ..... )⭐️ خدمات تخصصی تراپی مو  (احیا مو ، کراتین ، تراپی و ....)⭐️ خدمات تخصصی اکستنشن مو (با موهای صد درصد طبیعی و از سرچیده شده)⭐️ خدمات تخصصی مژه (اکستنشن، لیفت و لمینیت)لاین احیا و کراتین و فردائم با برندترین محصولات و جدیدترین دستگاه ها در برندترین سالن عظیمیه توسط برترین مدرس با ضمانت انجام میشود.جهت اطلاعات بیشتر با شماره های زیر تماس حاصل فرمایید📲09129612176📲02632510784",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/sarzamin-zibaee-karaj/gallery/01.jpg",
       "address_line": "عظیمیه، 45 متری کاج، بین ندا و پامچال جنوبی، پلاک 261 ساختمان دیارا / زعفرانیه، ماکویی پور شمالی",
       "province_code": "AL",
       "city_code": "karaj",
@@ -4675,6 +5403,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 4.31,
+      "rated_service_count": 64,
       "services": [
         {
           "name": "خدمات مو",
@@ -4684,7 +5414,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -4694,7 +5427,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -4704,7 +5440,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -4714,7 +5453,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -4724,7 +5466,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -4734,7 +5479,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/sarzamin-zibaee/"
@@ -4744,7 +5492,7 @@
       "slug": "salon-maryam-eshghi",
       "bio": "سالن زیبایی مریم عشقی کرج با مدیریت مریم عشقی به آدرس گوهردشت",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/_shared/pinkibook_icon.png",
       "address_line": "گوهردشت فلکه اول گوهر دشت بعد از نیکا مال نرسیده پل عابر ساختمان یاس ط 4 واحد 17",
       "province_code": "AL",
       "city_code": "karaj",
@@ -4762,7 +5510,23 @@
       ],
       "gallery_items": [],
       "personnel": [],
-      "services": [],
+      "average_rating": 5.0,
+      "rated_service_count": 3,
+      "services": [
+        {
+          "name": "خدمات عمومی",
+          "slug": "خدمات-عمومی",
+          "description": "",
+          "price": null,
+          "duration_minutes": null,
+          "category": "خدمات عمومی",
+          "image": "/_shared/pinkibook_icon.png",
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
+        }
+      ],
       "source_profile_url": "https://www.bia2aroosi.com/salon-maryam-eshghi/"
     },
     {
@@ -4770,7 +5534,7 @@
       "slug": "88071-leila-mehrani",
       "bio": "رنگ ولایت هیرکات ژورنالی پروتئینه واحیای مو وصافی واموزش درتمام لاینها با50درصد تخفیف درمدت محدود باشرایط دستیاری درسالنی شیک ‌و مجلل",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/88071-leila-mehrani/gallery/01.jpg",
       "address_line": "گوهردشت، سوم شرقی",
       "province_code": "AL",
       "city_code": "karaj",
@@ -4793,6 +5557,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 5.0,
+      "rated_service_count": 3,
       "services": [
         {
           "name": "خدمات مو",
@@ -4802,7 +5568,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -4812,7 +5581,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -4822,7 +5594,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -4832,7 +5607,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -4842,7 +5620,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -4852,7 +5633,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/88071/"
@@ -4862,7 +5646,7 @@
       "slug": "aroose_razmena-karaj",
       "bio": "برای ثبت نام بازدید عروس سالن راز منا لینک زیر را در صفحه مرورگر خود کپی کنید:https://forms.gle/PfnVnqqbB34RYdf98سالن زیبائی و عروس رازمنا  واقع در گوهردشت کرج :با کیفیت ترین خدمات آرایشی ، شینیون های مدرن و کلاسیک ، جدیدترین تکنیک رنگ و لایت (آمبره و سامبره و بالیاژ ) ، پاکسازی و درمان پوست ، خدمات تخصصی ناخن ، خدمات مژه و مو ، بافت و براشینگ مو ، ویتامینه و کراتینه مو ،گریم تخصصی و آرایش عروس ، بهترین میکاپ آرتیست ها و هیر استایلرهای حرفه ای با سالها تجربه در خدمت مشتریان عزیز میباشدلاین ناخن:ارائه خدمات با بهترین مواد و کیفیت بالاانواع کاشت شامل : - کاشت اکرولیک یا کاشت مادر --\tلمینیت-\tکاشت گریم-\tکاشت پلی ژل-\tکاشت بیبی بومر-\tصدف سازی-\tفرنچ دائم-\tکاشت فورمر-\tآموزش انواع کاشت ناخن و طراحی از مبتدی تا حرفه ایلاین مژه :-\tکاشت و اکستنشن مژه با استفاده از بهترین برندهای روز دنیا و تضمین عدم آسیب به مژه و چشم-\tلیفت و لمینیت مژه و ابرو با استفاده از بهترین مواد در محیطی آرام و مجلل.لاین رنگ :-\tارائه دهنده خدمات تخصص رنگ مو با جدیدترین متدهای روز دنیا-\tانواع لایتها با جدیدترین متد ازفرانسه و بوتاکس مو کلیه رنگ ومواد اوراللاین براشینگ ،کرلی و بافت :-\tارائه دهنده بهترین و جدیدترین خدمات  براشینگ و کرلی و انواع بافتها (حصیری – بافت از زیر – بافت از رو تیسوت – هلندی – تل – پنج تایی –تیغ ماهی – خطی – طنابی و ......)لاین ارایش دائم :-\tارائه انواع خدمات میکرو بلیدینگ و آرایش دائم با استفاده از بهترین برندها-\tقرینه سازی و پرپشت کردن ابرو با جدید ترین متدهای روز دنیا (میکروپیگمنتیش)لاین اصلاح و ابرو  و وکس:-\tخدمات اصلاح صورت و وکس با ماسکهای میوه ای و گیاهی و عصاره آلوئه ورالاین کوتاهی و هیرکات  :-\tجدید ترین متدهای هیرکات ژورنالی-\tکوتاهی با پیتاژ و قیچی و تیغ-\tکوتاهی با زاویه های مختلف-\tکوتاهی با ماشین موزر-\tازبین بردن موخره به صورت کامل با متد (میکرو کات بدون کوتاهی قد)پدیکور و مانیکور :-\tمانیکورو پدیکورتوسط پودر کراتین و کلسیم برای جلوگیری از خشکی وترک پاپاکسازی پوست :-\tپاکسازی و مراقبت روزانه پوست .جوانسازی . شفافسازی . اکسیژن تراپی وماساژ صورتلاین عروس :-\tسالن رازمنا با بکار بردن لاکچری ترین برندهای دنیا که سبب فیکس بودن تضمینی کار شده ، تلفیق سلیقه عروس خانمهای عزیز و تخصص پرسنل از مزایای بسیار مهم که منجر به خاص و بی نظیر بودن عروسها و رضایت صد در صدی مشتریان و عروس خانمهای عزیزمان میشود ، میباشد.سالن رازمنا قادر .به آموزش کلیه رشته های خدماتی لاین زیبائی میباشد.09121200551",
       "logo": "/_shared/pinkibook_icon.png",
-      "cover_image": null,
+      "cover_image": "/aroose_razmena-karaj/gallery/01.jpg",
       "address_line": "فلکه اول گوهردشت،ابتدای خیابان مطهری،جنب بانک رسالت، ساختمان البرز، طبقه اول",
       "province_code": "AL",
       "city_code": "karaj",
@@ -4889,6 +5673,8 @@
         }
       ],
       "personnel": [],
+      "average_rating": 3.94,
+      "rated_service_count": 103,
       "services": [
         {
           "name": "خدمات مو",
@@ -4898,7 +5684,10 @@
           "duration_minutes": null,
           "category": "خدمات مو",
           "image": "/_shared/hair.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ناخن",
@@ -4908,7 +5697,10 @@
           "duration_minutes": null,
           "category": "خدمات ناخن",
           "image": "/_shared/nail.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات مژه و ابرو",
@@ -4918,7 +5710,10 @@
           "duration_minutes": null,
           "category": "خدمات مژه و ابرو",
           "image": "/_shared/eyebrow.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات میکاپ و گریم",
@@ -4928,7 +5723,10 @@
           "duration_minutes": null,
           "category": "خدمات میکاپ و گریم",
           "image": "/_shared/makeup.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات پوست و زیبایی",
@@ -4938,7 +5736,10 @@
           "duration_minutes": null,
           "category": "خدمات پوست و زیبایی",
           "image": "/_shared/skin-beauty.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         },
         {
           "name": "خدمات ویژه عروس",
@@ -4948,7 +5749,10 @@
           "duration_minutes": null,
           "category": "خدمات ویژه عروس",
           "image": "/_shared/bride.png",
-          "personnel": []
+          "personnel": [],
+          "average_rating": null,
+          "review_count": null,
+          "comments": []
         }
       ],
       "source_profile_url": "https://www.bia2aroosi.com/aroose_razmena/"

@@ -1,0 +1,77 @@
+{
+  "categories": [
+    {
+      "id": "hair",
+      "name": "خدمات مو",
+      "icon": "/_shared/hair.png",
+      "subcategories": [
+        {"id": "hair-extension-braid", "name": "اکستنشن و بافت مو"},
+        {"id": "hair-extension-line", "name": "لاین اکستنشن مو"},
+        {"id": "hair-braid-line", "name": "لاین بافت مو"},
+        {"id": "hair-color-highlight-line", "name": "لاین تخصصی رنگ و لایت"},
+        {"id": "hair-keratin-restoration-line", "name": "لاین کراتین و احیا مو"},
+        {"id": "hair-cut-line", "name": "لاین کوپ و کوتاهی مو"},
+        {"id": "hair-keratin-protein-botox", "name": "کراتین و پروتئین تراپی و بوتاکس تخصصی"},
+        {"id": "hair-cut-specialized", "name": "کوتاهی تخصصی مو"}
+      ]
+    },
+    {
+      "id": "nail",
+      "name": "خدمات ناخن",
+      "icon": "/_shared/nail.png",
+      "subcategories": [
+        {"id": "nail-line", "name": "لاین تخصصی ناخن"},
+        {"id": "nail-pedicure-line", "name": "لاین تخصصی ناخن و پدیکور"},
+        {"id": "pedicure-relax-therapy-line", "name": "لاین پدیکور ریلکسی و درمانی و کف‌سابی"}
+      ]
+    },
+    {
+      "id": "lash-brow",
+      "name": "خدمات مژه و ابرو",
+      "icon": "/_shared/eyebrow.png",
+      "subcategories": [
+        {"id": "eyebrow-shaping-line", "name": "لاین اصلاح ابرو"},
+        {"id": "lash-extension-line", "name": "لاین اکستنشن مژه"},
+        {"id": "lash-brow-lift-lamination", "name": "لیفت و لمینیت مژه و ابرو"},
+        {"id": "temporary-lashes", "name": "مژه موقت"}
+      ]
+    },
+    {
+      "id": "makeup",
+      "name": "خدمات میکاپ و گریم",
+      "icon": "/_shared/makeup.png",
+      "subcategories": [
+        {"id": "vip-makeup-updo-line", "name": "لاین vip میکاپ و شینیون همراه"},
+        {"id": "permanent-makeup-line", "name": "لاین آرایش دائم"},
+        {"id": "makeup-updo-line", "name": "لاین میکاپ و شینیون"},
+        {"id": "professional-makeup-hairstyle", "name": "میکاپ حرفه‌ای و استایل مو"}
+      ]
+    },
+    {
+      "id": "skincare",
+      "name": "خدمات پوست و زیبایی",
+      "icon": "/_shared/skin-beauty.png",
+      "subcategories": [
+        {"id": "skin-treatment-cleansing-line", "name": "لاین درمانی و پاکسازی پوست"},
+        {"id": "massage-line", "name": "لاین ماساژ"}
+      ]
+    },
+    {
+      "id": "bridal",
+      "name": "خدمات ویژه عروس",
+      "icon": "/_shared/bride.png",
+      "subcategories": [
+        {"id": "vip-cip-bridal-line", "name": "لاین Vip و Cip عروس"},
+        {"id": "bridal-exclusive-package", "name": "پکیج‌های اختصاصی عروس"}
+      ]
+    },
+    {
+      "id": "general",
+      "name": "خدمات عمومی",
+      "icon": "/_shared/pinkibook_icon.png",
+      "subcategories": [
+        {"id": "waxing-threading", "name": "وکس و بند"}
+      ]
+    }
+  ]
+}
